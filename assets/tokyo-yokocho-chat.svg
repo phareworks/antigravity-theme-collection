@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes np { 0%,100% { opacity:0.65; } 50% { opacity:1; } }
+    @keyframes rr { 0% { transform:translate(0,-120px); opacity:0; } 15% { opacity:0.32; } 85% { opacity:0.24; } 100% { transform:translate(-76px,1060px); opacity:0; } }
+    .hl { animation: np 10s ease-in-out infinite; }
+    .hr { animation: np 13s ease-in-out infinite -4s; }
+    .rn { animation: rr 3.0s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="pL" cx="0%" cy="22%" r="34%"><stop offset="0%" stop-color="#F26DA8" stop-opacity="0.15"/><stop offset="100%" stop-color="#0A0914" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cR" cx="100%" cy="76%" r="34%"><stop offset="0%" stop-color="#63DFEA" stop-opacity="0.13"/><stop offset="100%" stop-color="#0A0914" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pinkGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#F26DA8" stop-opacity="0.28"/><stop offset="100%" stop-color="#0A0914" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#63DFEA" stop-opacity="0.26"/><stop offset="100%" stop-color="#0A0914" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#0A0914"/>
+  <rect class="hl" x="0" y="0" width="1600" height="1000" fill="url(#pL)"/>
+  <rect class="hr" x="0" y="0" width="1600" height="1000" fill="url(#cR)"/>
+  <g opacity="0.52">
+    
+        <g class="hl">
+          <ellipse cx="41.0" cy="843.0" rx="78" ry="106" fill="url(#pinkGlow)"/>
+          <rect x="26" y="784" width="30" height="118" rx="4" fill="#120D1E" stroke="#F26DA8" stroke-width="2.2"/>
+          <text x="41.0" y="825.8" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="19" fill="#F26DA8">東</text><text x="41.0" y="871.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="19" fill="#F26DA8">京</text>
+        </g>
+    
+        <g class="hr">
+          <ellipse cx="1559.0" cy="843.0" rx="78" ry="106" fill="url(#cyanGlow)"/>
+          <rect x="1544" y="784" width="30" height="118" rx="4" fill="#0D1522" stroke="#63DFEA" stroke-width="2.2"/>
+          <text x="1559.0" y="825.8" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="19" fill="#63DFEA">珈</text><text x="1559.0" y="871.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="19" fill="#63DFEA">琲</text>
+        </g>
+  </g>
+  <g class="rn" stroke="#63DFEA" stroke-linecap="round" stroke-width="1">
+    <line x1="88" y1="0" x2="76" y2="58"/><line x1="176" y1="54" x2="164" y2="112"/>
+    <line x1="1434" y1="22" x2="1422" y2="80"/><line x1="1522" y1="68" x2="1510" y2="126"/>
+  </g>
+</svg>

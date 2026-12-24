@@ -1,0 +1,62 @@
+{
+  "id": "fuji-dawn",
+  "label": "Mount Fuji · Morgenrot",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAF5EE",
+    "foreground": "#1F2433",
+    "primary": "#B83B5E",
+    "primaryForeground": "#FFF9F5",
+    "codeForeground": "#1D6B63",
+    "sidebar": "#F3ECE2",
+    "card": "#F2EAE0",
+    "homeGlow": "#E892A833",
+    "border": "#254B7A22",
+    "cardBorder": "#B83B5E26",
+    "link": "#24548A",
+    "success": "#1E6F4E",
+    "warning": "#9A5B0A",
+    "error": "#B8323B",
+    "sidebarStrong": "#EBE2D5",
+    "cardStrong": "#EAE0D3",
+    "borderStrong": "#254B7A44",
+    "cardBorderStrong": "#B83B5E52"
+  },
+  "syntax": {
+    "comment": "#616678",
+    "punctuation": "#505568",
+    "property": "#1D6B63",
+    "deleted": "#B8323B",
+    "inserted": "#1E6F4E",
+    "tag": "#B83B5E",
+    "constant": "#9A5B0A",
+    "number": "#A64B17",
+    "string": "#266B3F",
+    "attrName": "#9A5B0A",
+    "builtin": "#24548A",
+    "operator": "#2C5E8A",
+    "variable": "#1F2433",
+    "attrValue": "#266B3F",
+    "keyword": "#A82E58",
+    "function": "#24548A",
+    "className": "#8A4E0B",
+    "regex": "#6C3A9E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/fuji-dawn-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/fuji-dawn-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chatColumn": {
+      "src": "assets/fuji-dawn-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

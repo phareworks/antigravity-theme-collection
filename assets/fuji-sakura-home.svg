@@ -1,0 +1,474 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes twinkle-a { 0%, 100% { opacity: 0.22; } 50% { opacity: 0.94; } }
+    @keyframes twinkle-b { 0%, 100% { opacity: 0.8; } 48% { opacity: 0.16; } }
+    @keyframes fog-drift { 0%, 100% { transform: translateX(-34px); opacity: 0.08; } 50% { transform: translateX(42px); opacity: 0.14; } }
+    @keyframes ripple { 0%, 100% { transform: translateX(-8px); opacity: 0.56; } 50% { transform: translateX(10px); opacity: 0.92; } }
+    @keyframes lantern-breathe { 0%, 100% { opacity: 0.68; } 50% { opacity: 1; } }
+    @keyframes sway-l { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(0.9deg); } }
+    @keyframes sway-r { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-0.9deg); } }
+    @keyframes petal-a {
+      0% { transform: translate(0px, -40px) rotate(0deg); opacity: 0; }
+      8% { opacity: 0.92; }
+      50% { transform: translate(-115px, 310px) rotate(195deg); opacity: 0.85; }
+      92% { opacity: 0.7; }
+      100% { transform: translate(-245px, 650px) rotate(360deg); opacity: 0; }
+    }
+    @keyframes petal-b {
+      0% { transform: translate(0px, -40px) rotate(20deg); opacity: 0; }
+      10% { opacity: 0.86; }
+      48% { transform: translate(-80px, 270px) rotate(-185deg); opacity: 0.88; }
+      92% { opacity: 0.68; }
+      100% { transform: translate(-205px, 640px) rotate(-370deg); opacity: 0; }
+    }
+    @keyframes petal-c {
+      0% { transform: translate(0px, -30px) rotate(-15deg); opacity: 0; }
+      12% { opacity: 0.76; }
+      55% { transform: translate(-140px, 340px) rotate(170deg); opacity: 0.8; }
+      100% { transform: translate(-260px, 660px) rotate(340deg); opacity: 0; }
+    }
+    @keyframes crane-glide {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(16px, -6px); }
+    }
+    .sa { animation: twinkle-a 8s ease-in-out infinite; }
+    .sb { animation: twinkle-b 12s ease-in-out infinite; }
+    .sc { animation: twinkle-a 15s ease-in-out infinite -5s; }
+    .fog { animation: fog-drift 26s ease-in-out infinite; }
+    .fog2 { animation: fog-drift 30s ease-in-out infinite -11s; }
+    .rip { animation: ripple 11s ease-in-out infinite; }
+    .lant { animation: lantern-breathe 6s ease-in-out infinite; }
+    .bl { transform-origin: 0px 80px; animation: sway-l 17s ease-in-out infinite; }
+    .br { transform-origin: 1600px 66px; animation: sway-r 19s ease-in-out infinite -4s; }
+    .pa { animation: petal-a 14s linear infinite; }
+    .pb { animation: petal-b 17s linear infinite; }
+    .pc { animation: petal-c 20s linear infinite; }
+    .cr { animation: crane-glide 16s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060711"/>
+      <stop offset="44%" stop-color="#12152C"/>
+      <stop offset="82%" stop-color="#241C3A"/>
+      <stop offset="100%" stop-color="#2F2142"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1B32"/>
+      <stop offset="28%" stop-color="#111322"/>
+      <stop offset="72%" stop-color="#0D0E18"/>
+      <stop offset="100%" stop-color="#0D0E18"/>
+    </linearGradient>
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2F6" stop-opacity="0.38"/>
+      <stop offset="30%" stop-color="#F2C4D8" stop-opacity="0.16"/>
+      <stop offset="68%" stop-color="#8A6CA8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#12152C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="horizonBlush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F29CB8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7B4B75" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D0E18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fujiGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#333860"/>
+      <stop offset="58%" stop-color="#1D213B"/>
+      <stop offset="100%" stop-color="#131528"/>
+    </linearGradient>
+    <linearGradient id="snowCap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCF6FA"/>
+      <stop offset="65%" stop-color="#DDD4EC"/>
+      <stop offset="100%" stop-color="#9A94BC"/>
+    </linearGradient>
+    <radialGradient id="mistGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5C8DC" stop-opacity="0.88"/>
+      <stop offset="58%" stop-color="#967AA6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D0E18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE0A3" stop-opacity="0.85"/>
+      <stop offset="36%" stop-color="#F29C6B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F29C6B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moonReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8DCE8" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#0D0E18" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="toriiReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E86A6A" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#0D0E18" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pinkCloud" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F29CB8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#F29CB8" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#E5C8DC" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F29CB8" stop-opacity="0"/>
+    </linearGradient>
+    
+    <radialGradient id="skPG" cx="50%" cy="85%" r="85%">
+      <stop offset="0%" stop-color="#E882A8"/>
+      <stop offset="55%" stop-color="#FAD3E2"/>
+      <stop offset="100%" stop-color="#FFF5F9"/>
+    </radialGradient>
+    <g id="skBlossom">
+      <path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#skPG)" transform="rotate(-90)"/><path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#skPG)" transform="rotate(-18)"/><path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#skPG)" transform="rotate(54)"/><path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#skPG)" transform="rotate(126)"/><path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#skPG)" transform="rotate(198)"/>
+      <circle cx="0" cy="0" r="2.8" fill="#E882A8" fill-opacity="0.72"/>
+      <line x1="0" y1="0" x2="6.2" y2="0.0" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="6.2" cy="0.0" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="3.88" y2="2.82" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="3.88" cy="2.82" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="1.92" y2="5.9" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="1.92" cy="5.9" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="-1.48" y2="4.57" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-1.48" cy="4.57" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="-5.02" y2="3.64" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-5.02" cy="3.64" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="-4.8" y2="0.0" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-4.8" cy="0.0" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="-5.02" y2="-3.64" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-5.02" cy="-3.64" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="-1.48" y2="-4.57" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-1.48" cy="-4.57" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="1.92" y2="-5.9" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="1.92" cy="-5.9" r="0.9" fill="#FFE0A3"/><line x1="0" y1="0" x2="3.88" y2="-2.82" stroke="#FFE0A3" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="3.88" cy="-2.82" r="0.9" fill="#FFE0A3"/>
+    </g>
+    <g id="skPetal">
+      <path d="M0,0 C-4,-4 -4.5,-11 -1.5,-13 L0,-11 L1.5,-13 C4.5,-11 4,-4 0,0 Z" fill="#FAD3E2"/>
+    </g>
+    <g id="skBud">
+      <ellipse cx="0" cy="-4" rx="3.2" ry="5" fill="#E882A8"/>
+      <path d="M-2.2,0 Q0,3.5 2.2,0 Z" fill="#4A2736"/>
+    </g>
+    
+  </defs>
+
+  <!-- 1. Sky + delicate Milky Way blush -->
+  <rect x="0" y="0" width="1600" height="464" fill="url(#sky)"/>
+  <ellipse cx="800" cy="450" rx="700" ry="188" fill="url(#horizonBlush)"/>
+  <ellipse cx="520" cy="110" rx="460" ry="60" transform="rotate(-14 520 110)" fill="#B7A6D4" fill-opacity="0.04"/>
+  <circle class="sa" cx="674" cy="275" r="0.8" fill="#F6EEF8"/>
+<circle class="sa" cx="1250" cy="233" r="1.5" fill="#F6EEF8"/>
+<circle class="sc" cx="923" cy="140" r="0.8" fill="#F6EEF8"/>
+<circle class="sc" cx="185" cy="74" r="1.2" fill="#F6EEF8"/>
+<circle class="sa" cx="940" cy="23" r="1.5" fill="#F6EEF8"/>
+<circle class="sc" cx="663" cy="125" r="1.5" fill="#F6EEF8"/>
+<circle class="sb" cx="732" cy="200" r="1.5" fill="#F6EEF8"/>
+<circle class="sc" cx="1071" cy="57" r="1.2" fill="#F6EEF8"/>
+<circle class="sa" cx="1161" cy="167" r="1.2" fill="#F6EEF8"/>
+<circle class="sb" cx="308" cy="176" r="0.8" fill="#F6EEF8"/>
+<circle class="sc" cx="775" cy="204" r="1.5" fill="#F6EEF8"/>
+<circle class="sb" cx="205" cy="222" r="1.5" fill="#F6EEF8"/>
+<circle class="sa" cx="891" cy="277" r="1.5" fill="#F6EEF8"/>
+<circle class="sb" cx="1094" cy="150" r="1.5" fill="#F6EEF8"/>
+<circle class="sc" cx="1001" cy="280" r="0.8" fill="#F6EEF8"/>
+<circle class="sc" cx="479" cy="84" r="0.8" fill="#F6EEF8"/>
+<circle class="sc" cx="1091" cy="70" r="1.5" fill="#F6EEF8"/>
+<circle class="sb" cx="311" cy="264" r="1.0" fill="#F6EEF8"/>
+<circle class="sa" cx="1303" cy="251" r="1.5" fill="#F6EEF8"/>
+<circle class="sc" cx="1137" cy="146" r="1.5" fill="#F6EEF8"/>
+<circle class="sc" cx="650" cy="274" r="1.5" fill="#F6EEF8"/>
+<circle class="sb" cx="906" cy="121" r="1.2" fill="#F6EEF8"/>
+<circle class="sb" cx="38" cy="34" r="1.0" fill="#F6EEF8"/>
+<circle class="sc" cx="1243" cy="252" r="1.5" fill="#F6EEF8"/>
+<circle class="sb" cx="429" cy="151" r="1.5" fill="#F6EEF8"/>
+<circle class="sb" cx="1067" cy="272" r="1.5" fill="#F6EEF8"/>
+<circle class="sc" cx="1379" cy="35" r="1.2" fill="#F6EEF8"/>
+<circle class="sb" cx="957" cy="68" r="1.5" fill="#F6EEF8"/>
+<circle class="sc" cx="1487" cy="281" r="1.2" fill="#F6EEF8"/>
+<circle class="sb" cx="394" cy="235" r="1.5" fill="#F6EEF8"/>
+<circle class="sa" cx="1348" cy="154" r="1.5" fill="#F6EEF8"/>
+<circle class="sb" cx="217" cy="117" r="1.5" fill="#F6EEF8"/>
+<circle class="sa" cx="940" cy="25" r="0.8" fill="#F6EEF8"/>
+<circle class="sa" cx="944" cy="60" r="1.0" fill="#F6EEF8"/>
+<circle class="sa" cx="267" cy="40" r="1.2" fill="#F6EEF8"/>
+<circle class="sc" cx="1571" cy="200" r="1.0" fill="#F6EEF8"/>
+
+  <!-- 2. Cratered Full Moon + Halo -->
+  <circle cx="1095" cy="150" r="196" fill="url(#moonHalo)"/>
+  <circle cx="1095" cy="150" r="48" fill="#FCF4F8" fill-opacity="0.94"/>
+  <circle cx="1080" cy="138" r="11" fill="#E1CDE0" fill-opacity="0.32"/>
+  <circle cx="1114" cy="166" r="14" fill="#D9C2DA" fill-opacity="0.25"/>
+  <circle cx="1108" cy="132" r="6" fill="#E1CDE0" fill-opacity="0.26"/>
+
+  <!-- 3. Flying Japanese Cranes (Tsuru) silhouetted near moon -->
+  <g class="cr">
+    
+    <g transform="translate(950,146) scale(0.92,0.92)">
+      <path d="M-28,6 Q-12,-2 6,-2 L22,-6 Q26,-8 31,-5 L23,-2 Q12,3 -4,4 L-28,8 Z" fill="#F8F2F8"/>
+      <path d="M-8,-1 Q-22,-18 -40,-20 Q-26,-6 -16,0 Z" fill="#F8F2F8"/>
+      <path d="M-12,-5 Q-24,-16 -38,-18 Q-30,-10 -20,-4 Z" fill="#1F223B" fill-opacity="0.82"/>
+      <path d="M4,-1 Q-4,-20 -18,-26 Q-10,-8 -2,0 Z" fill="#F8F2F8" fill-opacity="0.94"/>
+      <path d="M-2,-6 Q-9,-18 -17,-24 Q-13,-12 -6,-4 Z" fill="#1F223B" fill-opacity="0.78"/>
+      <circle cx="24" cy="-5.8" r="1.4" fill="#E05A5A"/>
+      <line x1="-26" y1="6" x2="-42" y2="11" stroke="#1F223B" stroke-width="1.2"/>
+    </g>
+    
+    <g transform="translate(1024,178) scale(0.72,0.72)">
+      <path d="M-28,6 Q-12,-2 6,-2 L22,-6 Q26,-8 31,-5 L23,-2 Q12,3 -4,4 L-28,8 Z" fill="#F4ECF6"/>
+      <path d="M-8,-1 Q-22,-18 -40,-20 Q-26,-6 -16,0 Z" fill="#F4ECF6"/>
+      <path d="M-12,-5 Q-24,-16 -38,-18 Q-30,-10 -20,-4 Z" fill="#1F223B" fill-opacity="0.82"/>
+      <path d="M4,-1 Q-4,-20 -18,-26 Q-10,-8 -2,0 Z" fill="#F4ECF6" fill-opacity="0.94"/>
+      <path d="M-2,-6 Q-9,-18 -17,-24 Q-13,-12 -6,-4 Z" fill="#1F223B" fill-opacity="0.78"/>
+      <circle cx="24" cy="-5.8" r="1.4" fill="#E05A5A"/>
+      <line x1="-26" y1="6" x2="-42" y2="11" stroke="#1F223B" stroke-width="1.2"/>
+    </g>
+    
+    <g transform="translate(892,184) scale(0.62,0.62)">
+      <path d="M-28,6 Q-12,-2 6,-2 L22,-6 Q26,-8 31,-5 L23,-2 Q12,3 -4,4 L-28,8 Z" fill="#EAE2F0"/>
+      <path d="M-8,-1 Q-22,-18 -40,-20 Q-26,-6 -16,0 Z" fill="#EAE2F0"/>
+      <path d="M-12,-5 Q-24,-16 -38,-18 Q-30,-10 -20,-4 Z" fill="#1F223B" fill-opacity="0.82"/>
+      <path d="M4,-1 Q-4,-20 -18,-26 Q-10,-8 -2,0 Z" fill="#EAE2F0" fill-opacity="0.94"/>
+      <path d="M-2,-6 Q-9,-18 -17,-24 Q-13,-12 -6,-4 Z" fill="#1F223B" fill-opacity="0.78"/>
+      <circle cx="24" cy="-5.8" r="1.4" fill="#E05A5A"/>
+      <line x1="-26" y1="6" x2="-42" y2="11" stroke="#1F223B" stroke-width="1.2"/>
+    </g>
+  </g>
+
+  <!-- 4. Kasumi Cloud Bands behind Fuji -->
+  <rect x="190" y="254" width="440" height="18" rx="9" fill="url(#pinkCloud)"/>
+  <rect x="920" y="294" width="420" height="16" rx="8" fill="url(#pinkCloud)"/>
+
+  <!-- 5. Detailed Mount Fuji -->
+  <g>
+    <path d="M200 462 Q540 426 708 194 Q748 184 792 194 Q960 426 1300 462 Z" fill="url(#fujiGrad)"/>
+    <path d="M200 462 Q540 426 708 194 L722 276 Q642 380 564 462 Z" fill="#0B0C18" fill-opacity="0.34"/>
+    <path d="M708 194 Q748 184 792 194 Q828 242 874 294 L842 276 L816 308 L786 270 L752 312 L718 272 L688 306 L660 278 L628 294 Q672 242 708 194 Z" fill="url(#snowCap)"/>
+    <!-- Delicate ridge shading lines on snow -->
+    <path d="M736 196 L724 272 M768 196 L782 268 M750 194 L752 308" stroke="#ABA4C8" stroke-width="1.2" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- 6. Foothills & Japanese Black Pines -->
+  <path d="M0 462 L0 398 Q180 374 340 410 Q480 436 620 428 L720 462 Z" fill="#131426"/>
+  <path d="M890 462 Q1050 422 1220 398 Q1410 372 1600 404 L1600 462 Z" fill="#131426"/>
+  
+    <g transform="translate(112,456) scale(1.0)">
+      <path d="M0,0 Q-8,-28 -4,-52 Q2,-76 -14,-98" fill="none" stroke="#14101B" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-5,-48 Q22,-54 38,-66" fill="none" stroke="#14101B" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-4,-74 Q-28,-78 -44,-88" fill="none" stroke="#14101B" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M-66,-86 Q-44,-100 -20,-88 Q-44,-84 -66,-86 Z" fill="#16212C"/>
+      <path d="M-58,-90 Q-42,-98 -26,-90 Z" fill="#233647" fill-opacity="0.7"/>
+      <path d="M-36,-100 Q-14,-116 14,-100 Q-10,-94 -36,-100 Z" fill="#16212C"/>
+      <path d="M-26,-104 Q-12,-113 4,-104 Z" fill="#233647" fill-opacity="0.75"/>
+      <path d="M12,-66 Q38,-80 62,-64 Q36,-58 12,-66 Z" fill="#16212C"/>
+      <path d="M22,-70 Q38,-78 52,-68 Z" fill="#233647" fill-opacity="0.7"/>
+      <path d="M-12,-70 Q10,-80 28,-70 Q8,-64 -12,-70 Z" fill="#16212C"/>
+    </g>
+  
+    <g transform="translate(1488,456) scale(1.08)">
+      <path d="M0,0 Q-8,-28 -4,-52 Q2,-76 -14,-98" fill="none" stroke="#14101B" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-5,-48 Q22,-54 38,-66" fill="none" stroke="#14101B" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-4,-74 Q-28,-78 -44,-88" fill="none" stroke="#14101B" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M-66,-86 Q-44,-100 -20,-88 Q-44,-84 -66,-86 Z" fill="#16212C"/>
+      <path d="M-58,-90 Q-42,-98 -26,-90 Z" fill="#233647" fill-opacity="0.7"/>
+      <path d="M-36,-100 Q-14,-116 14,-100 Q-10,-94 -36,-100 Z" fill="#16212C"/>
+      <path d="M-26,-104 Q-12,-113 4,-104 Z" fill="#233647" fill-opacity="0.75"/>
+      <path d="M12,-66 Q38,-80 62,-64 Q36,-58 12,-66 Z" fill="#16212C"/>
+      <path d="M22,-70 Q38,-78 52,-68 Z" fill="#233647" fill-opacity="0.7"/>
+      <path d="M-12,-70 Q10,-80 28,-70 Q8,-64 -12,-70 Z" fill="#16212C"/>
+    </g>
+
+  <!-- 7. Kawaguchiko Lake fading into #0D0E18 -->
+  <rect x="0" y="460" width="1600" height="440" fill="url(#lake)"/>
+  <line x1="0" y1="461" x2="1600" y2="461" stroke="#F29CB8" stroke-opacity="0.28" stroke-width="1.4"/>
+  <g class="rip">
+    <rect x="1044" y="472" width="104" height="5" rx="2.5" fill="url(#moonReflect)"/>
+    <rect x="1062" y="488" width="68" height="4" rx="2" fill="#F4D8E6" fill-opacity="0.32"/>
+    <rect x="1076" y="506" width="44" height="3.2" rx="1.6" fill="#F4D8E6" fill-opacity="0.2"/>
+    <rect x="1086" y="526" width="24" height="2.6" rx="1.3" fill="#F4D8E6" fill-opacity="0.12"/>
+    <rect x="278" y="472" width="90" height="5" rx="2.5" fill="url(#toriiReflect)"/>
+    <rect x="292" y="490" width="58" height="4" rx="2" fill="#E86A6A" fill-opacity="0.24"/>
+    <rect x="304" y="510" width="34" height="3" rx="1.5" fill="#E86A6A" fill-opacity="0.14"/>
+    <rect x="442" y="472" width="30" height="4" rx="2" fill="#F2B87A" fill-opacity="0.4"/>
+    <rect x="448" y="490" width="18" height="3" rx="1.5" fill="#F2B87A" fill-opacity="0.22"/>
+  </g>
+  <g stroke="#B7A6D4" stroke-opacity="0.11" stroke-width="1.1" stroke-linecap="round">
+    <line x1="120" y1="538" x2="540" y2="538"/>
+    <line x1="660" y1="528" x2="960" y2="528"/>
+    <line x1="1180" y1="546" x2="1520" y2="546"/>
+    <line x1="420" y1="582" x2="1120" y2="582" stroke-opacity="0.06"/>
+  </g>
+
+  <!-- 8. Mist wisps -->
+  <ellipse class="fog" cx="560" cy="442" rx="450" ry="50" fill="url(#mistGrad)"/>
+  <ellipse class="fog2" cx="1080" cy="436" rx="470" ry="54" fill="url(#mistGrad)"/>
+
+  <!-- 9. LEFT: Detailed Vermilion Torii + Kasuga Stone Lantern -->
+  <path d="M0 462 L516 462 Q486 445 410 443 L0 443 Z" fill="#0B0C16"/>
+  
+    <g transform="translate(324,326) scale(1.0)">
+      <rect x="-56" y="18" width="14" height="122" fill="#C84448"/>
+      <rect x="42" y="18" width="14" height="122" fill="#C84448"/>
+      <rect x="-59" y="122" width="20" height="20" rx="2" fill="#191420"/>
+      <rect x="39" y="122" width="20" height="20" rx="2" fill="#191420"/>
+      <rect x="-80" y="34" width="160" height="10" rx="2" fill="#E55E5E"/>
+      <rect x="-58" y="32" width="18" height="14" rx="1" fill="#191420"/>
+      <rect x="40" y="32" width="18" height="14" rx="1" fill="#191420"/>
+      <rect x="-10" y="16" width="20" height="24" rx="2" fill="#191420" stroke="#F4C97A" stroke-width="1.5"/>
+      <line x1="0" y1="21" x2="0" y2="35" stroke="#F4C97A" stroke-width="1.2"/>
+      <path d="M-98,4 Q0,18 98,4 L94,18 Q0,31 -94,18 Z" fill="#E55E5E"/>
+      <path d="M-104,-2 Q0,12 104,-2 L100,6 Q0,19 -100,6 Z" fill="#191420"/>
+    </g>
+  
+    <g transform="translate(458,410) scale(0.92)">
+      <rect x="-13" y="42" width="26" height="8" rx="2" fill="#1A1B2E"/>
+      <rect x="-7" y="20" width="14" height="24" fill="#2A2B42"/>
+      <polygon points="-16,20 16,20 12,14 -12,14" fill="#1A1B2E"/>
+      <rect x="-11" y="-2" width="22" height="16" rx="2" fill="#2A2B42"/>
+      <rect x="-6" y="1" width="12" height="10" rx="1" fill="#FFE4AD"/>
+      <line x1="0" y1="1" x2="0" y2="11" stroke="#1A1B2E" stroke-width="1"/>
+      <path d="M-22,0 Q-10,-8 0,-18 Q10,-8 22,0 Z" fill="#1A1B2E"/>
+      <circle cx="0" cy="-20" r="3" fill="#2A2B42"/>
+      <circle class="lant" cx="0" cy="6" r="38" fill="url(#amberHalo)"/>
+    </g>
+
+  <!-- 10. RIGHT: Detailed 5-Story Chureito Pagoda -->
+  <g transform="translate(1346,206) scale(0.98)">
+<line x1="0" y1="0" x2="0" y2="54" stroke="#F2B86A" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="-4" y1="12" x2="4" y2="12" stroke="#F2B86A" stroke-width="1.4"/>
+<line x1="-4" y1="16" x2="4" y2="16" stroke="#F2B86A" stroke-width="1.4"/>
+<line x1="-4" y1="20" x2="4" y2="20" stroke="#F2B86A" stroke-width="1.4"/>
+<line x1="-4" y1="24" x2="4" y2="24" stroke="#F2B86A" stroke-width="1.4"/>
+<line x1="-4" y1="28" x2="4" y2="28" stroke="#F2B86A" stroke-width="1.4"/>
+<line x1="-4" y1="32" x2="4" y2="32" stroke="#F2B86A" stroke-width="1.4"/>
+<line x1="-4" y1="36" x2="4" y2="36" stroke="#F2B86A" stroke-width="1.4"/>
+<line x1="-4" y1="40" x2="4" y2="40" stroke="#F2B86A" stroke-width="1.4"/>
+<line x1="-4" y1="44" x2="4" y2="44" stroke="#F2B86A" stroke-width="1.4"/>
+<circle cx="0" cy="4" r="3.4" fill="#F2B86A"/>
+<path d="M-8,54 Q0,44 8,54 Z" fill="#1B1528"/>
+<path d="M-24.0,58 Q0,44 24.0,58 Q20.16,68 32.0,66 Q24.08,75 26.0,74 L-26.0,74 Q-24.08,75 -32.0,66 Q-20.16,68 -24.0,58 Z" fill="#1B1528"/>
+<path d="M-26.0,69 Q0,60 26.0,69" fill="none" stroke="#5A3752" stroke-width="1" stroke-opacity="0.7"/>
+<g stroke="#5A3752" stroke-width="1" stroke-opacity="0.5"><line x1="-26" y1="73" x2="-26" y2="77"/><line x1="-19" y1="73" x2="-19" y2="77"/><line x1="-12" y1="73" x2="-12" y2="77"/><line x1="-5" y1="73" x2="-5" y2="77"/><line x1="2" y1="73" x2="2" y2="77"/><line x1="9" y1="73" x2="9" y2="77"/><line x1="16" y1="73" x2="16" y2="77"/><line x1="23" y1="73" x2="23" y2="77"/></g>
+<rect x="-18.0" y="74" width="36" height="22" fill="#2B1D2F"/>
+<line x1="-21.0" y1="91" x2="21.0" y2="91" stroke="#5A3752" stroke-width="1.6"/>
+<rect x="-6.0" y="78" width="12" height="12" rx="1" fill="#F4C284" fill-opacity="0.72"/>
+<line x1="0" y1="78" x2="0" y2="90" stroke="#2B1D2F" stroke-width="1"/>
+<path d="M-29.0,96 Q0,82 29.0,96 Q25.2,106 39.0,104 Q30.099999999999998,113 33.0,112 L-33.0,112 Q-30.099999999999998,113 -39.0,104 Q-25.2,106 -29.0,96 Z" fill="#1B1528"/>
+<path d="M-33.0,107 Q0,98 33.0,107" fill="none" stroke="#5A3752" stroke-width="1" stroke-opacity="0.7"/>
+<g stroke="#5A3752" stroke-width="1" stroke-opacity="0.5"><line x1="-31" y1="111" x2="-31" y2="115"/><line x1="-24" y1="111" x2="-24" y2="115"/><line x1="-17" y1="111" x2="-17" y2="115"/><line x1="-10" y1="111" x2="-10" y2="115"/><line x1="-3" y1="111" x2="-3" y2="115"/><line x1="4" y1="111" x2="4" y2="115"/><line x1="11" y1="111" x2="11" y2="115"/><line x1="18" y1="111" x2="18" y2="115"/><line x1="25" y1="111" x2="25" y2="115"/><line x1="32" y1="111" x2="32" y2="115"/></g>
+<rect x="-23.0" y="112" width="46" height="24" fill="#2B1D2F"/>
+<line x1="-26.0" y1="131" x2="26.0" y2="131" stroke="#5A3752" stroke-width="1.6"/>
+<rect x="-7.0" y="116" width="14" height="14" rx="1" fill="#F4C284" fill-opacity="0.72"/>
+<line x1="0" y1="116" x2="0" y2="130" stroke="#2B1D2F" stroke-width="1"/>
+<path d="M-34.0,136 Q0,122 34.0,136 Q30.24,146 46.0,144 Q36.12,153 40.0,152 L-40.0,152 Q-36.12,153 -46.0,144 Q-30.24,146 -34.0,136 Z" fill="#1B1528"/>
+<path d="M-40.0,147 Q0,138 40.0,147" fill="none" stroke="#5A3752" stroke-width="1" stroke-opacity="0.7"/>
+<g stroke="#5A3752" stroke-width="1" stroke-opacity="0.5"><line x1="-36" y1="151" x2="-36" y2="155"/><line x1="-29" y1="151" x2="-29" y2="155"/><line x1="-22" y1="151" x2="-22" y2="155"/><line x1="-15" y1="151" x2="-15" y2="155"/><line x1="-8" y1="151" x2="-8" y2="155"/><line x1="-1" y1="151" x2="-1" y2="155"/><line x1="6" y1="151" x2="6" y2="155"/><line x1="13" y1="151" x2="13" y2="155"/><line x1="20" y1="151" x2="20" y2="155"/><line x1="27" y1="151" x2="27" y2="155"/><line x1="34" y1="151" x2="34" y2="155"/></g>
+<rect x="-28.0" y="152" width="56" height="26" fill="#2B1D2F"/>
+<line x1="-31.0" y1="173" x2="31.0" y2="173" stroke="#5A3752" stroke-width="1.6"/>
+<rect x="-8.0" y="156" width="16" height="14" rx="1" fill="#F4C284" fill-opacity="0.72"/>
+<line x1="0" y1="156" x2="0" y2="170" stroke="#2B1D2F" stroke-width="1"/>
+<path d="M-40.0,178 Q0,164 40.0,178 Q36.0,188 54.0,186 Q43.0,195 48.0,194 L-48.0,194 Q-43.0,195 -54.0,186 Q-36.0,188 -40.0,178 Z" fill="#1B1528"/>
+<path d="M-48.0,189 Q0,180 48.0,189" fill="none" stroke="#5A3752" stroke-width="1" stroke-opacity="0.7"/>
+<g stroke="#5A3752" stroke-width="1" stroke-opacity="0.5"><line x1="-42" y1="193" x2="-42" y2="197"/><line x1="-35" y1="193" x2="-35" y2="197"/><line x1="-28" y1="193" x2="-28" y2="197"/><line x1="-21" y1="193" x2="-21" y2="197"/><line x1="-14" y1="193" x2="-14" y2="197"/><line x1="-7" y1="193" x2="-7" y2="197"/><line x1="0" y1="193" x2="0" y2="197"/><line x1="7" y1="193" x2="7" y2="197"/><line x1="14" y1="193" x2="14" y2="197"/><line x1="21" y1="193" x2="21" y2="197"/><line x1="28" y1="193" x2="28" y2="197"/><line x1="35" y1="193" x2="35" y2="197"/><line x1="42" y1="193" x2="42" y2="197"/></g>
+<rect x="-34.0" y="194" width="68" height="28" fill="#2B1D2F"/>
+<line x1="-37.0" y1="217" x2="37.0" y2="217" stroke="#5A3752" stroke-width="1.6"/>
+<rect x="-9.0" y="198" width="18" height="14" rx="1" fill="#F4C284" fill-opacity="0.72"/>
+<line x1="0" y1="198" x2="0" y2="212" stroke="#2B1D2F" stroke-width="1"/>
+<path d="M-47.0,222 Q0,208 47.0,222 Q42.48,232 63.0,230 Q50.74,239 57.0,238 L-57.0,238 Q-50.74,239 -63.0,230 Q-42.48,232 -47.0,222 Z" fill="#1B1528"/>
+<path d="M-57.0,233 Q0,224 57.0,233" fill="none" stroke="#5A3752" stroke-width="1" stroke-opacity="0.7"/>
+<g stroke="#5A3752" stroke-width="1" stroke-opacity="0.5"><line x1="-49" y1="237" x2="-49" y2="241"/><line x1="-42" y1="237" x2="-42" y2="241"/><line x1="-35" y1="237" x2="-35" y2="241"/><line x1="-28" y1="237" x2="-28" y2="241"/><line x1="-21" y1="237" x2="-21" y2="241"/><line x1="-14" y1="237" x2="-14" y2="241"/><line x1="-7" y1="237" x2="-7" y2="241"/><line x1="0" y1="237" x2="0" y2="241"/><line x1="7" y1="237" x2="7" y2="241"/><line x1="14" y1="237" x2="14" y2="241"/><line x1="21" y1="237" x2="21" y2="241"/><line x1="28" y1="237" x2="28" y2="241"/><line x1="35" y1="237" x2="35" y2="241"/><line x1="42" y1="237" x2="42" y2="241"/><line x1="49" y1="237" x2="49" y2="241"/></g>
+<rect x="-41.0" y="238" width="82" height="34" fill="#2B1D2F"/>
+<line x1="-44.0" y1="267" x2="44.0" y2="267" stroke="#5A3752" stroke-width="1.6"/>
+<rect x="-10.0" y="242" width="20" height="14" rx="1" fill="#F4C284" fill-opacity="0.72"/>
+<line x1="0" y1="242" x2="0" y2="256" stroke="#2B1D2F" stroke-width="1"/>
+</g>
+
+  <!-- 11. Foreground Sakura Branches with 45+ true 5-petal notched blossoms -->
+  <g class="bl">
+    <path d="M-10 88 Q95 84 190 124 Q270 158 348 148 Q404 140 454 170" fill="none" stroke="#1C1220" stroke-width="11" stroke-linecap="round"/>
+    <path d="M168 118 Q214 72 280 54" fill="none" stroke="#1C1220" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M276 148 Q312 194 364 210" fill="none" stroke="#1C1220" stroke-width="4.5" stroke-linecap="round"/>
+    <use href="#skBlossom" transform="translate(99.5,83.0) rotate(294) scale(0.94)" opacity="0.89"/>
+<use href="#skBlossom" transform="translate(58.1,74.2) rotate(114) scale(0.54)" opacity="0.91"/>
+<use href="#skBlossom" transform="translate(53.1,67.7) rotate(213) scale(0.93)" opacity="0.95"/>
+<use href="#skBlossom" transform="translate(77.6,73.9) rotate(210) scale(0.55)" opacity="0.96"/>
+<use href="#skBlossom" transform="translate(21.6,111.6) rotate(199) scale(0.5)" opacity="0.86"/>
+<use href="#skBud" transform="translate(32.9,109.8) rotate(13) scale(0.91)"/>
+<use href="#skBlossom" transform="translate(48.4,61.8) rotate(62) scale(0.7)" opacity="0.92"/>
+<use href="#skBlossom" transform="translate(77.1,106.5) rotate(105) scale(0.64)" opacity="0.91"/>
+<use href="#skBud" transform="translate(57.5,77.9) rotate(204) scale(0.99)"/>
+<use href="#skBlossom" transform="translate(77.9,108.8) rotate(24) scale(0.84)" opacity="0.82"/><use href="#skBlossom" transform="translate(166.5,72.0) rotate(66) scale(0.58)" opacity="0.97"/>
+<use href="#skBlossom" transform="translate(189.1,108.5) rotate(338) scale(0.67)" opacity="0.87"/>
+<use href="#skBud" transform="translate(173.9,116.9) rotate(156) scale(0.78)"/>
+<use href="#skBlossom" transform="translate(119.6,124.9) rotate(212) scale(0.56)" opacity="0.89"/>
+<use href="#skBlossom" transform="translate(146.2,123.6) rotate(268) scale(0.87)" opacity="0.97"/>
+<use href="#skBlossom" transform="translate(187.0,160.1) rotate(232) scale(0.68)" opacity="0.95"/>
+<use href="#skBlossom" transform="translate(205.8,86.1) rotate(13) scale(0.56)" opacity="0.9"/>
+<use href="#skBlossom" transform="translate(147.1,101.5) rotate(56) scale(0.61)" opacity="0.95"/>
+<use href="#skBlossom" transform="translate(175.4,84.2) rotate(288) scale(0.75)" opacity="0.8"/>
+<use href="#skBud" transform="translate(174.9,160.3) rotate(87) scale(0.73)"/>
+<use href="#skBlossom" transform="translate(148.2,145.5) rotate(330) scale(0.72)" opacity="0.84"/>
+<use href="#skBud" transform="translate(191.3,99.6) rotate(161) scale(0.82)"/><use href="#skBlossom" transform="translate(366.2,151.5) rotate(131) scale(0.49)" opacity="0.8"/>
+<use href="#skBlossom" transform="translate(324.7,149.1) rotate(351) scale(0.95)" opacity="0.97"/>
+<use href="#skBlossom" transform="translate(303.2,169.3) rotate(320) scale(0.78)" opacity="0.98"/>
+<use href="#skBlossom" transform="translate(308.7,159.2) rotate(236) scale(0.8)" opacity="0.81"/>
+<use href="#skBlossom" transform="translate(292.3,165.9) rotate(128) scale(0.93)" opacity="0.86"/>
+<use href="#skBlossom" transform="translate(312.4,125.7) rotate(12) scale(0.64)" opacity="0.94"/>
+<use href="#skBlossom" transform="translate(321.5,106.3) rotate(152) scale(0.63)" opacity="0.98"/>
+<use href="#skBud" transform="translate(292.5,143.2) rotate(287) scale(1.15)"/>
+<use href="#skBud" transform="translate(320.1,154.5) rotate(19) scale(0.86)"/>
+<use href="#skBlossom" transform="translate(290.8,122.7) rotate(14) scale(0.54)" opacity="0.87"/>
+<use href="#skBud" transform="translate(281.5,173.4) rotate(339) scale(0.76)"/>
+<use href="#skBlossom" transform="translate(275.7,139.5) rotate(277) scale(0.67)" opacity="0.84"/><use href="#skBlossom" transform="translate(255.9,62.9) rotate(141) scale(0.56)" opacity="0.99"/>
+<use href="#skBlossom" transform="translate(270.6,76.4) rotate(45) scale(0.61)" opacity="0.92"/>
+<use href="#skBlossom" transform="translate(274.8,58.2) rotate(135) scale(0.6)" opacity="0.94"/>
+<use href="#skBlossom" transform="translate(284.1,70.4) rotate(321) scale(0.58)" opacity="0.99"/>
+<use href="#skBlossom" transform="translate(241.3,39.7) rotate(204) scale(0.54)" opacity="0.95"/>
+<use href="#skBlossom" transform="translate(243.8,58.5) rotate(102) scale(0.57)" opacity="0.88"/><use href="#skBlossom" transform="translate(432.4,142.3) rotate(344) scale(0.47)" opacity="0.92"/>
+<use href="#skBlossom" transform="translate(438.6,187.0) rotate(181) scale(0.72)" opacity="0.93"/>
+<use href="#skBlossom" transform="translate(426.9,147.6) rotate(43) scale(0.61)" opacity="0.84"/>
+<use href="#skBlossom" transform="translate(418.9,162.1) rotate(9) scale(0.72)" opacity="0.93"/>
+<use href="#skBlossom" transform="translate(419.1,167.9) rotate(201) scale(0.77)" opacity="0.89"/>
+<use href="#skBud" transform="translate(415.4,161.4) rotate(260) scale(0.76)"/>
+<use href="#skBud" transform="translate(403.4,176.8) rotate(158) scale(0.97)"/>
+  </g>
+  <g class="br">
+    <path d="M1610 72 Q1490 92 1388 136 Q1312 168 1244 162" fill="none" stroke="#1C1220" stroke-width="10" stroke-linecap="round"/>
+    <path d="M1444 114 Q1398 66 1336 48" fill="none" stroke="#1C1220" stroke-width="5" stroke-linecap="round"/>
+    <use href="#skBlossom" transform="translate(1540.8,68.9) rotate(149) scale(0.62)" opacity="0.81"/>
+<use href="#skBud" transform="translate(1496.0,105.6) rotate(322) scale(0.97)"/>
+<use href="#skBud" transform="translate(1511.3,80.6) rotate(275) scale(0.93)"/>
+<use href="#skBud" transform="translate(1552.2,101.3) rotate(83) scale(0.75)"/>
+<use href="#skBlossom" transform="translate(1517.4,49.8) rotate(1) scale(0.51)" opacity="0.85"/>
+<use href="#skBud" transform="translate(1502.5,72.3) rotate(127) scale(1.14)"/>
+<use href="#skBlossom" transform="translate(1488.3,81.8) rotate(37) scale(0.78)" opacity="0.92"/>
+<use href="#skBlossom" transform="translate(1508.2,110.9) rotate(61) scale(0.6)" opacity="0.86"/>
+<use href="#skBud" transform="translate(1558.8,40.8) rotate(176) scale(1.05)"/>
+<use href="#skBlossom" transform="translate(1564.2,90.6) rotate(159) scale(0.8)" opacity="0.82"/><use href="#skBlossom" transform="translate(1384.5,127.8) rotate(165) scale(0.83)" opacity="0.97"/>
+<use href="#skBlossom" transform="translate(1406.7,122.1) rotate(237) scale(0.81)" opacity="0.86"/>
+<use href="#skBlossom" transform="translate(1424.5,94.7) rotate(302) scale(0.55)" opacity="0.94"/>
+<use href="#skBlossom" transform="translate(1412.2,109.2) rotate(137) scale(0.54)" opacity="0.84"/>
+<use href="#skBlossom" transform="translate(1430.9,104.8) rotate(279) scale(0.59)" opacity="0.99"/>
+<use href="#skBlossom" transform="translate(1408.6,113.0) rotate(150) scale(0.78)" opacity="0.87"/>
+<use href="#skBlossom" transform="translate(1395.8,110.4) rotate(209) scale(0.81)" opacity="0.98"/>
+<use href="#skBlossom" transform="translate(1461.7,93.9) rotate(341) scale(0.73)" opacity="0.87"/>
+<use href="#skBlossom" transform="translate(1414.7,112.6) rotate(204) scale(0.49)" opacity="0.9"/>
+<use href="#skBlossom" transform="translate(1417.7,134.4) rotate(329) scale(0.88)" opacity="0.96"/>
+<use href="#skBud" transform="translate(1437.2,95.7) rotate(6) scale(0.8)"/>
+<use href="#skBlossom" transform="translate(1456.0,144.1) rotate(137) scale(0.85)" opacity="0.95"/><use href="#skBud" transform="translate(1263.0,149.7) rotate(189) scale(1.01)"/>
+<use href="#skBud" transform="translate(1294.0,151.8) rotate(48) scale(1.14)"/>
+<use href="#skBud" transform="translate(1306.8,148.6) rotate(344) scale(0.84)"/>
+<use href="#skBlossom" transform="translate(1262.2,140.4) rotate(348) scale(0.54)" opacity="0.79"/>
+<use href="#skBlossom" transform="translate(1298.2,151.0) rotate(281) scale(0.95)" opacity="1.0"/>
+<use href="#skBlossom" transform="translate(1323.4,138.0) rotate(174) scale(0.63)" opacity="0.89"/>
+<use href="#skBud" transform="translate(1276.5,153.1) rotate(128) scale(0.92)"/>
+<use href="#skBlossom" transform="translate(1334.7,156.3) rotate(129) scale(0.7)" opacity="0.86"/>
+<use href="#skBud" transform="translate(1258.3,149.8) rotate(155) scale(0.72)"/><use href="#skBlossom" transform="translate(1342.4,59.3) rotate(330) scale(0.65)" opacity="0.95"/>
+<use href="#skBlossom" transform="translate(1339.8,70.8) rotate(46) scale(0.75)" opacity="0.91"/>
+<use href="#skBud" transform="translate(1322.6,59.2) rotate(184) scale(1.14)"/>
+<use href="#skBlossom" transform="translate(1349.7,53.7) rotate(131) scale(0.75)" opacity="0.9"/>
+<use href="#skBlossom" transform="translate(1359.6,45.6) rotate(311) scale(0.41)" opacity="0.83"/>
+  </g>
+
+  <!-- 12. 28 Tumbling 5-Petal Notched Falling Petals -->
+  <g class="pa" style="animation-delay:-14.7s" opacity="0.72"><use href="#skPetal" transform="translate(998,5) rotate(237) scale(0.81)"/></g>
+<g class="pb" style="animation-delay:-6.0s" opacity="1"><use href="#skPetal" transform="translate(1198,-44) rotate(207) scale(0.94)"/></g>
+<g class="pc" style="animation-delay:-6.5s" opacity="0.86"><use href="#skPetal" transform="translate(1172,-33) rotate(178) scale(0.99)"/></g>
+<g class="pa" style="animation-delay:-14.8s" opacity="0.72"><use href="#skPetal" transform="translate(674,39) rotate(312) scale(0.92)"/></g>
+<g class="pb" style="animation-delay:-11.9s" opacity="0.72"><use href="#skPetal" transform="translate(1120,-43) rotate(34) scale(0.95)"/></g>
+<g class="pc" style="animation-delay:-7.9s" opacity="1"><use href="#skPetal" transform="translate(1264,26) rotate(217) scale(1.26)"/></g>
+<g class="pa" style="animation-delay:-2.5s" opacity="1"><use href="#skPetal" transform="translate(787,-14) rotate(172) scale(1.19)"/></g>
+<g class="pb" style="animation-delay:-13.4s" opacity="0.86"><use href="#skPetal" transform="translate(1452,-10) rotate(195) scale(0.99)"/></g>
+<g class="pc" style="animation-delay:-6.2s" opacity="1"><use href="#skPetal" transform="translate(1210,18) rotate(161) scale(0.97)"/></g>
+<g class="pa" style="animation-delay:-2.2s" opacity="1"><use href="#skPetal" transform="translate(1224,-36) rotate(98) scale(1.21)"/></g>
+<g class="pb" style="animation-delay:-7.6s" opacity="0.86"><use href="#skPetal" transform="translate(431,17) rotate(132) scale(0.95)"/></g>
+<g class="pc" style="animation-delay:-9.8s" opacity="1"><use href="#skPetal" transform="translate(1249,30) rotate(212) scale(1.34)"/></g>
+<g class="pa" style="animation-delay:-6.6s" opacity="1"><use href="#skPetal" transform="translate(433,33) rotate(139) scale(1.21)"/></g>
+<g class="pb" style="animation-delay:-7.0s" opacity="0.72"><use href="#skPetal" transform="translate(414,-44) rotate(313) scale(1.23)"/></g>
+<g class="pc" style="animation-delay:-12.3s" opacity="1"><use href="#skPetal" transform="translate(1465,13) rotate(251) scale(1.0)"/></g>
+<g class="pa" style="animation-delay:-5.9s" opacity="0.72"><use href="#skPetal" transform="translate(245,25) rotate(301) scale(0.82)"/></g>
+<g class="pb" style="animation-delay:-15.5s" opacity="0.72"><use href="#skPetal" transform="translate(190,-25) rotate(275) scale(1.15)"/></g>
+<g class="pc" style="animation-delay:-10.6s" opacity="1"><use href="#skPetal" transform="translate(733,-38) rotate(66) scale(0.82)"/></g>
+<g class="pa" style="animation-delay:-5.9s" opacity="0.72"><use href="#skPetal" transform="translate(405,-26) rotate(2) scale(0.83)"/></g>
+<g class="pb" style="animation-delay:-8.0s" opacity="0.86"><use href="#skPetal" transform="translate(1226,28) rotate(146) scale(0.97)"/></g>
+<g class="pc" style="animation-delay:-8.6s" opacity="0.86"><use href="#skPetal" transform="translate(850,-44) rotate(194) scale(1.03)"/></g>
+<g class="pa" style="animation-delay:-15.6s" opacity="0.72"><use href="#skPetal" transform="translate(1056,-39) rotate(310) scale(0.91)"/></g>
+<g class="pb" style="animation-delay:-5.3s" opacity="0.72"><use href="#skPetal" transform="translate(502,28) rotate(327) scale(1.22)"/></g>
+<g class="pc" style="animation-delay:-4.0s" opacity="0.72"><use href="#skPetal" transform="translate(229,36) rotate(185) scale(0.84)"/></g>
+<g class="pa" style="animation-delay:-11.0s" opacity="0.86"><use href="#skPetal" transform="translate(500,27) rotate(46) scale(0.89)"/></g>
+<g class="pb" style="animation-delay:-8.9s" opacity="1"><use href="#skPetal" transform="translate(435,-8) rotate(130) scale(0.83)"/></g>
+<g class="pc" style="animation-delay:-9.1s" opacity="0.86"><use href="#skPetal" transform="translate(1433,19) rotate(310) scale(1.34)"/></g>
+<g class="pa" style="animation-delay:-7.5s" opacity="0.72"><use href="#skPetal" transform="translate(1122,9) rotate(293) scale(0.9)"/></g>
+</svg>

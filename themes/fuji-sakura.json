@@ -1,0 +1,62 @@
+{
+  "id": "fuji-sakura",
+  "label": "Mount Fuji · Sakura",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D0E18",
+    "foreground": "#F0ECF4",
+    "primary": "#F29CB8",
+    "primaryForeground": "#0D0E18",
+    "codeForeground": "#7FD6C2",
+    "sidebar": "#090A12",
+    "card": "#151728",
+    "homeGlow": "#F29CB82E",
+    "border": "#B7A6D424",
+    "cardBorder": "#F29CB82B",
+    "link": "#8BB8F8",
+    "success": "#6DD0A4",
+    "warning": "#F4C37A",
+    "error": "#F27D84",
+    "sidebarStrong": "#06070D",
+    "cardStrong": "#1B1E33",
+    "borderStrong": "#B7A6D448",
+    "cardBorderStrong": "#F29CB859"
+  },
+  "syntax": {
+    "comment": "#8A8BA8",
+    "punctuation": "#A7A6C2",
+    "property": "#7FD6C2",
+    "deleted": "#F27D84",
+    "inserted": "#6DD0A4",
+    "tag": "#F29CB8",
+    "constant": "#F4C37A",
+    "number": "#F2A87A",
+    "string": "#98DBA8",
+    "attrName": "#F4C37A",
+    "builtin": "#8BB8F8",
+    "operator": "#9EC8F5",
+    "variable": "#F0ECF4",
+    "attrValue": "#98DBA8",
+    "keyword": "#F28FB1",
+    "function": "#8BB8F8",
+    "className": "#F7CF8B",
+    "regex": "#C9A4F5"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/fuji-sakura-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/fuji-sakura-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/fuji-sakura-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "arashiyama-koi",
+  "label": "Arashiyama · Bambus & Koi",
+  "mode": "dark",
+  "seeds": {
+    "background": "#08110E",
+    "foreground": "#EAF2EE",
+    "primary": "#74D4A2",
+    "primaryForeground": "#08110E",
+    "codeForeground": "#88DBC8",
+    "sidebar": "#050C09",
+    "card": "#0F1D18",
+    "homeGlow": "#74D4A22B",
+    "border": "#7C998E26",
+    "cardBorder": "#74D4A22B",
+    "link": "#78C2E8",
+    "success": "#74D4A2",
+    "warning": "#F2BE68",
+    "error": "#F07B75",
+    "sidebarStrong": "#030806",
+    "cardStrong": "#142620",
+    "borderStrong": "#7C998E4A",
+    "cardBorderStrong": "#74D4A259"
+  },
+  "syntax": {
+    "comment": "#7C998E",
+    "punctuation": "#9CB5AB",
+    "property": "#88DBC8",
+    "deleted": "#F07B75",
+    "inserted": "#74D4A2",
+    "tag": "#F08C74",
+    "constant": "#F2BE68",
+    "number": "#F09C67",
+    "string": "#9CE0A8",
+    "attrName": "#F2BE68",
+    "builtin": "#78C2E8",
+    "operator": "#92D2E8",
+    "variable": "#EAF2EE",
+    "attrValue": "#9CE0A8",
+    "keyword": "#F28E7E",
+    "function": "#78C2E8",
+    "className": "#F5CF82",
+    "regex": "#C5A3EB"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/arashiyama-koi-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/arashiyama-koi-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/arashiyama-koi-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

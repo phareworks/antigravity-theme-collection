@@ -1,0 +1,62 @@
+{
+  "id": "kyoto-rain",
+  "label": "Kyoto · Regen",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0F14",
+    "foreground": "#EEEAE3",
+    "primary": "#F2A65A",
+    "primaryForeground": "#0B0F14",
+    "codeForeground": "#76CCA3",
+    "sidebar": "#080B0F",
+    "card": "#131A22",
+    "homeGlow": "#F2A65A2E",
+    "border": "#8EA9BD22",
+    "cardBorder": "#F2A65A29",
+    "link": "#78B7E6",
+    "success": "#6AC79B",
+    "warning": "#F4BE6A",
+    "error": "#F07878",
+    "sidebarStrong": "#05080B",
+    "cardStrong": "#18212C",
+    "borderStrong": "#8EA9BD48",
+    "cardBorderStrong": "#F2A65A59"
+  },
+  "syntax": {
+    "comment": "#8292A3",
+    "punctuation": "#9FAEB8",
+    "property": "#76CCA3",
+    "deleted": "#F07878",
+    "inserted": "#6AC79B",
+    "tag": "#F28879",
+    "constant": "#F4BE6A",
+    "number": "#F2A65A",
+    "string": "#95D4A0",
+    "attrName": "#F4BE6A",
+    "builtin": "#78B7E6",
+    "operator": "#96CBE8",
+    "variable": "#EEEAE3",
+    "attrValue": "#95D4A0",
+    "keyword": "#F29482",
+    "function": "#78B7E6",
+    "className": "#F6CE82",
+    "regex": "#CEA3EB"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/kyoto-rain-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/kyoto-rain-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/kyoto-rain-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes dl { 0% { transform:translate(0,-40px) rotate(0deg); opacity:0; } 12% { opacity:0.68; } 55% { transform:translate(52px,510px) rotate(180deg); opacity:0.56; } 100% { transform:translate(18px,1040px) rotate(350deg); opacity:0; } }
+    @keyframes dr { 0% { transform:translate(0,-40px) rotate(20deg); opacity:0; } 12% { opacity:0.64; } 50% { transform:translate(-54px,480px) rotate(-170deg); opacity:0.52; } 100% { transform:translate(-20px,1040px) rotate(-330deg); opacity:0; } }
+    .pl { animation: dl 19s linear infinite; }
+    .pr { animation: dr 22s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="bL" cx="0%" cy="18%" r="34%"><stop offset="0%" stop-color="#E8A2B8" stop-opacity="0.22"/><stop offset="100%" stop-color="#FAF5EE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="iR" cx="100%" cy="84%" r="34%"><stop offset="0%" stop-color="#4A6D99" stop-opacity="0.11"/><stop offset="100%" stop-color="#FAF5EE" stop-opacity="0"/></radialGradient>
+    
+    <radialGradient id="fdcPG" cx="50%" cy="85%" r="85%">
+      <stop offset="0%" stop-color="#D96B8C"/>
+      <stop offset="55%" stop-color="#F5C2D2"/>
+      <stop offset="100%" stop-color="#FFF5F9"/>
+    </radialGradient>
+    <g id="fdcBlossom">
+      <path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#fdcPG)" transform="rotate(-90)"/><path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#fdcPG)" transform="rotate(-18)"/><path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#fdcPG)" transform="rotate(54)"/><path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#fdcPG)" transform="rotate(126)"/><path d="M0,-2 C-5,-8 -6,-18 -2.2,-20 L0,-17.5 L2.2,-20 C6,-18 5,-8 0,-2 Z" fill="url(#fdcPG)" transform="rotate(198)"/>
+      <circle cx="0" cy="0" r="2.8" fill="#D96B8C" fill-opacity="0.72"/>
+      <line x1="0" y1="0" x2="6.2" y2="0.0" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="6.2" cy="0.0" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="3.88" y2="2.82" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="3.88" cy="2.82" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="1.92" y2="5.9" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="1.92" cy="5.9" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="-1.48" y2="4.57" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-1.48" cy="4.57" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="-5.02" y2="3.64" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-5.02" cy="3.64" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="-4.8" y2="0.0" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-4.8" cy="0.0" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="-5.02" y2="-3.64" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-5.02" cy="-3.64" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="-1.48" y2="-4.57" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="-1.48" cy="-4.57" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="1.92" y2="-5.9" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="1.92" cy="-5.9" r="0.9" fill="#B85C1C"/><line x1="0" y1="0" x2="3.88" y2="-2.82" stroke="#B85C1C" stroke-width="0.6" stroke-opacity="0.85"/><circle cx="3.88" cy="-2.82" r="0.9" fill="#B85C1C"/>
+    </g>
+    <g id="fdcPetal">
+      <path d="M0,0 C-4,-4 -4.5,-11 -1.5,-13 L0,-11 L1.5,-13 C4.5,-11 4,-4 0,0 Z" fill="#F5C2D2"/>
+    </g>
+    <g id="fdcBud">
+      <ellipse cx="0" cy="-4" rx="3.2" ry="5" fill="#D96B8C"/>
+      <path d="M-2.2,0 Q0,3.5 2.2,0 Z" fill="#4A2736"/>
+    </g>
+    
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#FAF5EE"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#bL)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#iR)"/>
+
+  <!-- Upper delicate branch tips -->
+  <path d="M-6 54 Q68 62 132 96" fill="none" stroke="#5D424D" stroke-width="5" stroke-linecap="round" stroke-opacity="0.65"/>
+  <use href="#fdcBud" transform="translate(82.0,55.5) rotate(32) scale(0.97)"/>
+<use href="#fdcBlossom" transform="translate(44.0,75.4) rotate(125) scale(0.6)" opacity="0.98"/>
+<use href="#fdcBlossom" transform="translate(80.7,64.8) rotate(326) scale(0.48)" opacity="0.88"/>
+<use href="#fdcBlossom" transform="translate(59.1,74.4) rotate(255) scale(0.56)" opacity="0.8"/>
+<use href="#fdcBlossom" transform="translate(92.2,70.3) rotate(295) scale(0.41)" opacity="0.85"/>
+  <path d="M1606 48 Q1530 62 1468 94" fill="none" stroke="#5D424D" stroke-width="5" stroke-linecap="round" stroke-opacity="0.65"/>
+  <use href="#fdcBlossom" transform="translate(1546.6,59.7) rotate(140) scale(0.41)" opacity="0.93"/>
+<use href="#fdcBlossom" transform="translate(1531.8,62.7) rotate(316) scale(0.4)" opacity="0.78"/>
+<use href="#fdcBlossom" transform="translate(1516.7,57.5) rotate(211) scale(0.65)" opacity="0.79"/>
+<use href="#fdcBlossom" transform="translate(1506.6,56.2) rotate(148) scale(0.71)" opacity="0.8"/>
+<use href="#fdcBud" transform="translate(1540.6,52.8) rotate(158) scale(1.11)"/>
+
+  <!-- Subtle Fuji & Seigaiha lower corners -->
+  <path d="M0 1000 L0 912 Q86 894 146 832 Q160 828 174 832 Q226 894 294 944 L294 1000 Z" fill="#2B4D7A" fill-opacity="0.09"/>
+  <circle cx="1390.0" cy="938.0" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1390.0" cy="938.0" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1390.0" cy="938.0" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1445.5" cy="938.0" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1445.5" cy="938.0" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1445.5" cy="938.0" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1501.0" cy="938.0" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1501.0" cy="938.0" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1501.0" cy="938.0" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1556.5" cy="938.0" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1556.5" cy="938.0" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1556.5" cy="938.0" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1417.6" cy="954.8" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1417.6" cy="954.8" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1417.6" cy="954.8" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1473.1" cy="954.8" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1473.1" cy="954.8" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1473.1" cy="954.8" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1528.6" cy="954.8" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1528.6" cy="954.8" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1528.6" cy="954.8" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1584.1" cy="954.8" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1584.1" cy="954.8" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1584.1" cy="954.8" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1390.0" cy="971.6" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1390.0" cy="971.6" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1390.0" cy="971.6" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1445.5" cy="971.6" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1445.5" cy="971.6" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1445.5" cy="971.6" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1501.0" cy="971.6" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1501.0" cy="971.6" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1501.0" cy="971.6" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1556.5" cy="971.6" r="30.0" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1556.5" cy="971.6" r="21.6" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+<circle cx="1556.5" cy="971.6" r="13.2" fill="none" stroke="#2B4D7A" stroke-opacity="0.11" stroke-width="1"/>
+
+  <g class="pl" style="animation-delay:-8.1s" opacity="0.86"><use href="#fdcPetal" transform="translate(66,0) rotate(69) scale(0.87)"/></g>
+<g class="pr" style="animation-delay:-15.1s" opacity="1"><use href="#fdcPetal" transform="translate(162,0) rotate(83) scale(1.08)"/></g>
+<g class="pl" style="animation-delay:-14.3s" opacity="0.72"><use href="#fdcPetal" transform="translate(222,0) rotate(170) scale(0.85)"/></g>
+<g class="pr" style="animation-delay:-1.5s" opacity="0.72"><use href="#fdcPetal" transform="translate(1530,0) rotate(82) scale(0.82)"/></g>
+<g class="pl" style="animation-delay:-1.3s" opacity="0.86"><use href="#fdcPetal" transform="translate(1434,0) rotate(77) scale(0.95)"/></g>
+<g class="pr" style="animation-delay:-15.7s" opacity="0.86"><use href="#fdcPetal" transform="translate(1376,0) rotate(112) scale(1.06)"/></g>
+</svg>
