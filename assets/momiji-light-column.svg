@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" preserveAspectRatio="none">
+  <style>
+    @keyframes col-pulse { 0%, 100% { opacity: 0.42; } 50% { opacity: 0.92; } }
+    .da { animation: col-pulse 8.5s ease-in-out infinite; }
+    .db { animation: col-pulse 11.5s ease-in-out infinite -4s; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="veil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FBF5EE" stop-opacity="0"/>
+      <stop offset="6%" stop-color="#FBF5EE" stop-opacity="0.46"/>
+      <stop offset="14%" stop-color="#FBF5EE" stop-opacity="0.58"/>
+      <stop offset="86%" stop-color="#FBF5EE" stop-opacity="0.58"/>
+      <stop offset="94%" stop-color="#FBF5EE" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#FBF5EE" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B83B28" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#B83B28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#945308" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#945308" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1000" height="1000" fill="url(#veil)"/>
+  <svg x="0" y="0" width="32" height="1000" viewBox="0 0 32 1000" preserveAspectRatio="xMinYMin meet">
+    <line x1="14" y1="36" x2="14" y2="964" stroke="#7A5442" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="14" y1="180" x2="22" y2="180" stroke="#7A5442" stroke-opacity="0.2" stroke-width="1"/>
+    <line x1="14" y1="500" x2="20" y2="500" stroke="#7A5442" stroke-opacity="0.15" stroke-width="1"/>
+    <line x1="14" y1="820" x2="22" y2="820" stroke="#7A5442" stroke-opacity="0.2" stroke-width="1"/>
+    
+    <g class="da"><circle cx="14" cy="180" r="8" fill="url(#glow1)"/><circle cx="14" cy="180" r="1.9" fill="#B83B28"/></g>
+    <g class="db"><circle cx="14" cy="820" r="8" fill="url(#glow2)"/><circle cx="14" cy="820" r="1.9" fill="#945308"/></g>
+  </svg>
+  <svg x="968" y="0" width="32" height="1000" viewBox="0 0 32 1000" preserveAspectRatio="xMaxYMin meet">
+    <line x1="18" y1="36" x2="18" y2="964" stroke="#7A5442" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="10" y1="180" x2="18" y2="180" stroke="#7A5442" stroke-opacity="0.2" stroke-width="1"/>
+    <line x1="12" y1="500" x2="18" y2="500" stroke="#7A5442" stroke-opacity="0.15" stroke-width="1"/>
+    <line x1="10" y1="820" x2="18" y2="820" stroke="#7A5442" stroke-opacity="0.2" stroke-width="1"/>
+    
+    <g class="db"><circle cx="18" cy="180" r="8" fill="url(#glow2)"/><circle cx="18" cy="180" r="1.9" fill="#945308"/></g>
+    <g class="da"><circle cx="18" cy="820" r="8" fill="url(#glow1)"/><circle cx="18" cy="820" r="1.9" fill="#B83B28"/></g>
+  </svg>
+</svg>

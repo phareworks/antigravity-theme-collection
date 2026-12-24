@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <defs>
+    <radialGradient id="cL" cx="0%" cy="22%" r="34%"><stop offset="0%" stop-color="#F0706E" stop-opacity="0.14"/><stop offset="100%" stop-color="#0C0F1A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cR" cx="100%" cy="78%" r="34%"><stop offset="0%" stop-color="#7AD6CC" stop-opacity="0.1"/><stop offset="100%" stop-color="#0C0F1A" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#0C0F1A"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#cL)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#cR)"/>
+</svg>

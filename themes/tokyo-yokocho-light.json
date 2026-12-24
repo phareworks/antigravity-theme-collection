@@ -1,0 +1,62 @@
+{
+  "id": "tokyo-yokocho-light",
+  "label": "Tokyo · Yokocho",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAF4F8",
+    "foreground": "#1E1A2E",
+    "primary": "#C22B78",
+    "primaryForeground": "#FFF8FC",
+    "codeForeground": "#0E6B7A",
+    "sidebar": "#F3E9F1",
+    "card": "#F2E7F0",
+    "homeGlow": "#E564A82E",
+    "border": "#4E3E6E22",
+    "cardBorder": "#C22B7826",
+    "link": "#235399",
+    "success": "#1B6E52",
+    "warning": "#99560A",
+    "error": "#BE2C48",
+    "sidebarStrong": "#EBDFEA",
+    "cardStrong": "#E9DCE8",
+    "borderStrong": "#4E3E6E46",
+    "cardBorderStrong": "#C22B7852"
+  },
+  "syntax": {
+    "comment": "#625D7A",
+    "punctuation": "#4E4966",
+    "property": "#0E6B7A",
+    "deleted": "#BE2C48",
+    "inserted": "#1B6E52",
+    "tag": "#B5236E",
+    "constant": "#99560A",
+    "number": "#A84718",
+    "string": "#1F6B48",
+    "attrName": "#99560A",
+    "builtin": "#235399",
+    "operator": "#1C5C8C",
+    "variable": "#1E1A2E",
+    "attrValue": "#1F6B48",
+    "keyword": "#B82672",
+    "function": "#235399",
+    "className": "#8F4E0A",
+    "regex": "#6D32A8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/tokyo-citypop-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/tokyo-citypop-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chatColumn": {
+      "src": "assets/tokyo-citypop-light-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

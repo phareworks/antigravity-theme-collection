@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "nihon-themes",
   "displayName": "Nihon",
-  "version": "2.0.0",
-  "description": "Japanese UI theme pack for Antigravity with 5 WCAG AA palettes (4 Dark + 1 Light) and 15 CSS-animated SVG wallpapers: Mount Fuji & Sakura, Kyoto Rain, Ukiyo-e Dawn, Tokyo Neon-Yokocho, and Arashiyama Bamboo & Koi.",
+  "version": "3.0.0",
+  "description": "Japanese UI theme pack for Antigravity with 14 WCAG AA themes: 5 automatic Dark/Light day-night pairs (Mount Fuji & Sakura, Kyoto Shrine, Arashiyama Bamboo, Tokyo Yokocho/City Pop, Momiji Autumn), 3 solo dark themes (Hokkaido Onsen, Kintsugi Gold, Miyajima Floating Torii), and a painterly WebP vs. pure SVG comparison.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "PhareWorks",
@@ -19,14 +19,19 @@
     "mount-fuji",
     "kyoto",
     "tokyo",
+    "city-pop",
+    "momiji",
+    "hokkaido",
+    "kintsugi",
+    "miyajima",
     "ukiyo-e",
     "animated-svg",
     "dark-mode",
     "light-mode"
   ],
   "suggestedPrompts": [
-    "Show me how to switch between the 5 Nihon themes in Antigravity",
-    "Tune the Mount Fuji Sakura theme wallpaper opacity or colors",
-    "Create a matching light-mode variant for Kyoto Rain"
+    "Compare Mount Fuji · Sakura (SVG) with Mount Fuji · Sakura (Painterly)",
+    "Show me all 5 day/night theme pairs in Nihon v3.0",
+    "Tune the wallpaper opacity or colors of my active Nihon theme"
   ]
 }

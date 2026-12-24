@@ -1,0 +1,62 @@
+{
+  "id": "momiji-autumn",
+  "label": "Momiji · Herbst",
+  "mode": "dark",
+  "seeds": {
+    "background": "#120B0B",
+    "foreground": "#F4ECE6",
+    "primary": "#E86F51",
+    "primaryForeground": "#120B0B",
+    "codeForeground": "#7ED1B2",
+    "sidebar": "#0B0707",
+    "card": "#1D1212",
+    "homeGlow": "#E86F5130",
+    "border": "#B58C8224",
+    "cardBorder": "#E86F512B",
+    "link": "#80BBE8",
+    "success": "#6ECB9B",
+    "warning": "#F2BE66",
+    "error": "#F2777A",
+    "sidebarStrong": "#070404",
+    "cardStrong": "#261818",
+    "borderStrong": "#B58C8248",
+    "cardBorderStrong": "#E86F5159"
+  },
+  "syntax": {
+    "comment": "#9C837E",
+    "punctuation": "#B59E98",
+    "property": "#7ED1B2",
+    "deleted": "#F2777A",
+    "inserted": "#6ECB9B",
+    "tag": "#E86F51",
+    "constant": "#F2BE66",
+    "number": "#F0955E",
+    "string": "#9FD496",
+    "attrName": "#F2BE66",
+    "builtin": "#80BBE8",
+    "operator": "#9AC9E8",
+    "variable": "#F4ECE6",
+    "attrValue": "#9FD496",
+    "keyword": "#EE7B5E",
+    "function": "#80BBE8",
+    "className": "#F7CE7E",
+    "regex": "#D09EE8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/momiji-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/momiji-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/momiji-dark-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

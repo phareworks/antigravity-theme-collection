@@ -1,0 +1,62 @@
+{
+  "id": "kyoto-shrine-light",
+  "label": "Kyoto · Schrein",
+  "mode": "light",
+  "seeds": {
+    "background": "#F9F4EC",
+    "foreground": "#1F1C18",
+    "primary": "#B8432E",
+    "primaryForeground": "#FFF9F5",
+    "codeForeground": "#1E6B5C",
+    "sidebar": "#F2EBE0",
+    "card": "#F1E9DD",
+    "homeGlow": "#D96B4F2E",
+    "border": "#66584824",
+    "cardBorder": "#B8432E26",
+    "link": "#255682",
+    "success": "#1F6E4A",
+    "warning": "#94590C",
+    "error": "#B83232",
+    "sidebarStrong": "#EAE0D2",
+    "cardStrong": "#E8DDD0",
+    "borderStrong": "#66584846",
+    "cardBorderStrong": "#B8432E52"
+  },
+  "syntax": {
+    "comment": "#666058",
+    "punctuation": "#544E46",
+    "property": "#1E6B5C",
+    "deleted": "#B83232",
+    "inserted": "#1F6E4A",
+    "tag": "#AE3B27",
+    "constant": "#94590C",
+    "number": "#A64918",
+    "string": "#276A3C",
+    "attrName": "#94590C",
+    "builtin": "#255682",
+    "operator": "#2C5C84",
+    "variable": "#1F1C18",
+    "attrValue": "#276A3C",
+    "keyword": "#AD3628",
+    "function": "#255682",
+    "className": "#8A4D0A",
+    "regex": "#733B99"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/kyoto-shrine-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/kyoto-shrine-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chatColumn": {
+      "src": "assets/kyoto-shrine-light-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

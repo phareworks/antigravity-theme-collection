@@ -2,42 +2,65 @@
   <img src="assets/logo.svg" alt="Nihon Theme Pack Logo" width="96" height="96" />
 </p>
 
-<h1 align="center">Nihon — Japanese Theme Pack for Google Antigravity</h1>
+<h1 align="center">Nihon v3.0 — Japanese Theme Pack for Google Antigravity</h1>
 
 <p align="center">
-  Five handcrafted, WCAG AA-verified UI themes (4 Dark + 1 Light) paired with 15 pure CSS-animated SVG wallpapers for Home, Chat, and Reading Column surfaces.
+  <strong>14 WCAG AA-verified themes</strong>: 5 automatic Dark/Light day–night pairs, 3 solo dark moods, and a side-by-side <strong>Pure SVG vs. Painterly WebP</strong> comparison for Mount Fuji &amp; Sakura.
 </p>
 
 ---
 
-## Included Themes
+## 5 Automatic Day / Night Pairs
 
-| Preset | Mode | Background | Primary | Scene & Animations |
-| :--- | :--- | :--- | :--- | :--- |
-| **Mount Fuji · Sakura** | Dark | `#0D0E18` | `#F29CB8` | Cratered full moon, flying cranes (*tsuru*), Mount Fuji, vermilion Torii, Kasuga stone lantern, 5-story Chureito pagoda, black pines, 5-petal notched Sakura blossoms, and 28 tumbling petals. |
-| **Kyoto · Regen** | Dark | `#0B0F14` | `#F2A65A` | Yasaka pagoda in mist, receding Fushimi-Inari Torii alley, Machiya houses with *kōshi* lattices & *noren* curtains, swaying ribbed *chōchin* lanterns, puddle ripples, and 3-layer slanted rain. |
-| **Mount Fuji · Morgenrot** | Light | `#FAF5EE` | `#B83B5E` | Hokusai Ukiyo-e woodblock look on warm *washi* paper: rising coral sun, *kasumi* cloud bands, *aizome*-indigo Mount Fuji, Kanagawa-inspired waves, Torii, flying cranes, and floating petals. |
-| **Tokyo · Neon-Yokocho** | Dark | `#0A0914` | `#F26DA8` | Rainy Shinjuku alley with skyline & Tokyo Tower beacon, overhead power lines, flickering vertical neon signs, rising ramen steam, and colorful asphalt reflections. |
-| **Arashiyama · Bambus & Koi** | Dark | `#08110E` | `#74D4A2` | Three-layer moonlit bamboo grove, curved vermilion *taiko-bashi* bridge, stone lantern, lotus pads, swimming Koi carp (Kohaku & Yamabuki), and 24 rising *hotaru* fireflies. |
+Shared preset labels automatically follow your macOS / Antigravity **Dark / Light** appearance mode:
+
+| Preset Label | Dark Scene (`#bg`) | Light Scene (`#bg`) |
+| :--- | :--- | :--- |
+| **Mount Fuji · Sakura** | Moonlit Fuji, flying cranes, 5-petal Sakura, Torii, Chureito pagoda & drifting *tōrō nagashi* lanterns (`#0D0E18`) | Hokusai Ukiyo-e *Morgenrot*, *aizome*-indigo Fuji & Kanagawa waves on warm *washi* (`#FAF5EE`) |
+| **Kyoto · Schrein** | Yasaka pagoda, Fushimi-Inari alley, *chōchin* lanterns, puddle ripples & 3-layer rain (`#0B0F14`) | Golden morning mist filtering through vermilion Fushimi-Inari Torii & cedars (`#F9F4EC`) |
+| **Arashiyama · Bambus** | Three-layer moonlit bamboo grove, *taiko-bashi* bridge, swimming Koi & fireflies (`#08110E`) | Sunlit emerald bamboo forest with diagonal sunbeams (`#F4F7F3`) |
+| **Tokyo · Yokocho** | Rainy Shinjuku alley, Tokyo Tower beacon, vertical neon signs & ramen steam (`#0A0914`) | 1986 **City Pop** (Hiroshi Nagai style): pastel sky, Tokyo Bay, palm silhouettes & retro clouds (`#FAF4F8`) |
+| **Momiji · Herbst** | Moonlit autumn maple leaves (*momiji*) drifting over a vermilion temple bridge (`#120B0B`) | Warm sunlit autumn maple foliage & golden mist (`#FBF5EE`) |
+
+## 3 Solo Dark Themes
+
+| Preset Label | `#bg` | Primary | Mood |
+| :--- | :--- | :--- | :--- |
+| **Hokkaido · Onsen & Schnee** | `#0B1018` | `#8CC4F2` | Steaming *rotenburo* hot spring, snowy cedars, stone lanterns & 42 falling snowflakes |
+| **Kintsugi · Sumi & Gold** | `#0B0B0D` | `#E6BE68` | Minimalist sumi-ink black with subtly pulsing golden lacquer seams & fine gold dust |
+| **Miyajima · Floating Torii** | `#0C0F1A` | `#F0706E` | Iconic *ryōbu-torii* in the Seto Inland Sea at dusk with drifting *tōrō nagashi* lanterns |
+
+## 3A vs 3B Comparison (Mount Fuji · Sakura)
+
+| Variant | Home Surface | Chat Surface |
+| :--- | :--- | :--- |
+| **`Mount Fuji · Sakura`** (3A) | Pure animated vector SVG (`39 KB`, crisp on any DPI, drifting water lanterns & petals) | Animated SVG Sakura margins |
+| **`Mount Fuji · Sakura (Painterly)`** (3B) | Lush 1920×1080 painterly WebP artwork (`131 KB`, blended into `#0D0E18`) | Animated SVG Sakura margins |
 
 ---
 
-## Wallpaper Previews
+## Previews
 
-### Mount Fuji · Sakura (Dark)
-![Mount Fuji Sakura](assets/fuji-sakura-home.svg)
+### Mount Fuji · Sakura — Painterly WebP (3B) vs. Pure Animated SVG (3A)
+![Mount Fuji Sakura Painterly](assets/fuji-sakura-painterly-home.webp)
+![Mount Fuji Sakura SVG](assets/fuji-sakura-home.svg)
 
-### Kyoto · Regen (Dark)
-![Kyoto Rain](assets/kyoto-rain-home.svg)
+### Momiji · Herbst (Dark / Light)
+![Momiji Dark](assets/momiji-dark-home.svg)
+![Momiji Light](assets/momiji-light-home.svg)
 
-### Mount Fuji · Morgenrot (Light)
-![Mount Fuji Morgenrot](assets/fuji-dawn-home.svg)
+### Hokkaido · Onsen & Schnee
+![Hokkaido Onsen](assets/hokkaido-onsen-home.svg)
 
-### Tokyo · Neon-Yokocho (Dark)
+### Kintsugi · Sumi & Gold
+![Kintsugi Gold](assets/kintsugi-gold-home.svg)
+
+### Miyajima · Floating Torii
+![Miyajima Floating Torii](assets/miyajima-torii-home.svg)
+
+### Tokyo · City Pop (Light) & Neon-Yokocho (Dark)
+![Tokyo City Pop](assets/tokyo-citypop-light-home.svg)
 ![Tokyo Neon-Yokocho](assets/tokyo-yokocho-home.svg)
-
-### Arashiyama · Bambus & Koi (Dark)
-![Arashiyama Bamboo & Koi](assets/arashiyama-koi-home.svg)
 
 ---
 
@@ -52,31 +75,21 @@ agy plugin install ./nihon-themes
 
 ### Option 2: Manual Install
 
-Copy the repository directory into your global Antigravity plugins folder:
-
 ```bash
 git clone https://github.com/phareworks/nihon-themes.git ~/.gemini/config/plugins/nihon-themes
 ```
 
-### Activate a Theme in Antigravity App
+### Activate in Antigravity App
 
-1. Open **Plugins > Installed > Nihon**.
-2. Click **Apply** on any of the 5 theme cards under **Themes**.
-3. Switch presets anytime or revert to `Default` under **Settings > Appearance > Preset**.
+1. Open **Plugins > Installed > Nihon** and click **Apply** on any theme card.
+2. Switch presets anytime under **Settings > Appearance > Preset**.
 
 *(Requires Antigravity App `v2.42.0+`.)*
 
 ---
 
-## Design & Technical Details
+## Technical Highlights
 
-- **Pure CSS-animated SVGs** — zero JavaScript, zero external subresources, zero heavy `feGaussianBlur` filters (smooth radial-gradient halos only).
-- **Accessibility first** — every palette and Prism syntax token passes WCAG AA contrast thresholds (`>= 4.5:1` for body and primary controls, `>= 3:1` for accents and comments).
-- **Reduced motion** — all 15 wallpaper SVGs honor `@media (prefers-reduced-motion: reduce)`.
-- **Legible chat surfaces** — `chat` wallpapers keep the center reading pane calm, while `chatColumn` adds a subtle translucent veil with non-distorting edge anchors.
-
----
-
-## License
-
-MIT License — Copyright (c) 2026 [PhareWorks](https://github.com/phareworks).
+- **40 pure CSS-animated SVGs** + **1 optimized painterly WebP** — zero JavaScript, zero `feGaussianBlur` filters, full `@media (prefers-reduced-motion: reduce)` support.
+- **WCAG AA verified** — every UI & Prism syntax token across all 14 themes passes contrast requirements (`>= 4.5:1` body/primary, `>= 3:1` accents/comments).
+- **MIT License** — Copyright (c) 2026 [PhareWorks](https://github.com/phareworks).

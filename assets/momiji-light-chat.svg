@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
+  <style>
+    @keyframes ml { 0% { transform:translate(0,-40px) rotate(0deg); opacity:0; } 12% { opacity:0.74; } 55% { transform:translate(48px,520px) rotate(170deg); opacity:0.6; } 100% { transform:translate(16px,1040px) rotate(330deg); opacity:0; } }
+    .m1 { animation: ml 19s linear infinite; }
+    .m2 { animation: ml 24s linear infinite -8s; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="aL" cx="0%" cy="20%" r="34%"><stop offset="0%" stop-color="#E86F51" stop-opacity="0.16"/><stop offset="100%" stop-color="#FBF5EE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="aR" cx="100%" cy="80%" r="34%"><stop offset="0%" stop-color="#F2B644" stop-opacity="0.12"/><stop offset="100%" stop-color="#FBF5EE" stop-opacity="0"/></radialGradient>
+    
+    <g id="mjclightLeafA"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#BA2E24"/></g>
+    <g id="mjclightLeafB"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#D95D28"/></g>
+    <g id="mjclightLeafC"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#C88A1E"/></g>
+    
+  </defs>
+  <rect x="0" y="0" width="1600" height="1000" fill="#FBF5EE"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#aL)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#aR)"/>
+  <use href="#mjclightLeafB" transform="translate(80.4,61.3) rotate(198) scale(0.77)" opacity="0.88"/>
+<use href="#mjclightLeafA" transform="translate(25.8,63.0) rotate(224) scale(0.84)" opacity="0.91"/>
+<use href="#mjclightLeafA" transform="translate(54.6,37.0) rotate(47) scale(0.64)" opacity="0.89"/>
+<use href="#mjclightLeafB" transform="translate(78.0,66.9) rotate(227) scale(0.71)" opacity="0.82"/>
+<use href="#mjclightLeafC" transform="translate(64.4,52.0) rotate(278) scale(0.83)" opacity="0.82"/>
+<use href="#mjclightLeafA" transform="translate(38.9,52.8) rotate(289) scale(0.63)" opacity="0.85"/>
+  <use href="#mjclightLeafB" transform="translate(1557.3,69.4) rotate(307) scale(0.86)" opacity="0.84"/>
+<use href="#mjclightLeafA" transform="translate(1541.5,35.1) rotate(134) scale(0.92)" opacity="0.88"/>
+<use href="#mjclightLeafC" transform="translate(1528.4,52.9) rotate(110) scale(0.66)" opacity="0.78"/>
+<use href="#mjclightLeafA" transform="translate(1544.7,75.7) rotate(31) scale(0.78)" opacity="0.97"/>
+<use href="#mjclightLeafC" transform="translate(1511.6,44.1) rotate(103) scale(0.68)" opacity="0.96"/>
+<use href="#mjclightLeafC" transform="translate(1540.4,78.8) rotate(152) scale(0.6)" opacity="0.89"/>
+  <g class="m1"><use href="#mjclightLeafA" transform="translate(86,0) scale(0.85)"/></g>
+  <g class="m2"><use href="#mjclightLeafC" transform="translate(1510,0) scale(0.8)"/></g>
+  <g class="m2" style="animation-delay:-12s"><use href="#mjclightLeafB" transform="translate(164,0) scale(0.75)"/></g>
+  <g class="m1" style="animation-delay:-7s"><use href="#mjclightLeafA" transform="translate(1432,0) scale(0.75)"/></g>
+</svg>

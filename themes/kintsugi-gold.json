@@ -1,0 +1,62 @@
+{
+  "id": "kintsugi-gold",
+  "label": "Kintsugi · Sumi & Gold",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0B0D",
+    "foreground": "#F0EDE6",
+    "primary": "#E6BE68",
+    "primaryForeground": "#0B0B0D",
+    "codeForeground": "#82D1C0",
+    "sidebar": "#070709",
+    "card": "#141317",
+    "homeGlow": "#E6BE682B",
+    "border": "#A69A8224",
+    "cardBorder": "#E6BE682E",
+    "link": "#86BCE8",
+    "success": "#70CC9C",
+    "warning": "#E6BE68",
+    "error": "#EB7A7E",
+    "sidebarStrong": "#040406",
+    "cardStrong": "#1C1B20",
+    "borderStrong": "#A69A8248",
+    "cardBorderStrong": "#E6BE685E"
+  },
+  "syntax": {
+    "comment": "#8E8980",
+    "punctuation": "#AAA49A",
+    "property": "#82D1C0",
+    "deleted": "#EB7A7E",
+    "inserted": "#70CC9C",
+    "tag": "#E69273",
+    "constant": "#E6BE68",
+    "number": "#E8A663",
+    "string": "#A1D49E",
+    "attrName": "#E6BE68",
+    "builtin": "#86BCE8",
+    "operator": "#9CC8E8",
+    "variable": "#F0EDE6",
+    "attrValue": "#A1D49E",
+    "keyword": "#EB987A",
+    "function": "#86BCE8",
+    "className": "#F2D185",
+    "regex": "#C9A4EB"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/kintsugi-gold-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/kintsugi-gold-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/kintsugi-gold-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

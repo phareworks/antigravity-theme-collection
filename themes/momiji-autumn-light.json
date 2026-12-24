@@ -1,0 +1,62 @@
+{
+  "id": "momiji-autumn-light",
+  "label": "Momiji · Herbst",
+  "mode": "light",
+  "seeds": {
+    "background": "#FBF5EE",
+    "foreground": "#241814",
+    "primary": "#B83B28",
+    "primaryForeground": "#FFF8F3",
+    "codeForeground": "#1E695B",
+    "sidebar": "#F3EAE0",
+    "card": "#F4E9DC",
+    "homeGlow": "#E078502E",
+    "border": "#7A544222",
+    "cardBorder": "#B83B2826",
+    "link": "#265585",
+    "success": "#226B46",
+    "warning": "#945308",
+    "error": "#B82D32",
+    "sidebarStrong": "#ECE0D3",
+    "cardStrong": "#EBDDD0",
+    "borderStrong": "#7A544246",
+    "cardBorderStrong": "#B83B2852"
+  },
+  "syntax": {
+    "comment": "#6E5D55",
+    "punctuation": "#594A43",
+    "property": "#1E695B",
+    "deleted": "#B82D32",
+    "inserted": "#226B46",
+    "tag": "#B83B28",
+    "constant": "#945308",
+    "number": "#A64714",
+    "string": "#29693A",
+    "attrName": "#945308",
+    "builtin": "#265585",
+    "operator": "#2D5B82",
+    "variable": "#241814",
+    "attrValue": "#29693A",
+    "keyword": "#B03524",
+    "function": "#265585",
+    "className": "#8A4908",
+    "regex": "#783A96"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/momiji-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/momiji-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chatColumn": {
+      "src": "assets/momiji-light-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "arashiyama-bamboo-light",
+  "label": "Arashiyama · Bambus",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4F7F3",
+    "foreground": "#17241D",
+    "primary": "#1E6E4C",
+    "primaryForeground": "#F7FBF8",
+    "codeForeground": "#1A6662",
+    "sidebar": "#EBF1EA",
+    "card": "#E9EFE8",
+    "homeGlow": "#4DA87A2E",
+    "border": "#2D523E22",
+    "cardBorder": "#1E6E4C26",
+    "link": "#1F5680",
+    "success": "#1E6E4C",
+    "warning": "#8F5A0B",
+    "error": "#B53838",
+    "sidebarStrong": "#E0EAE0",
+    "cardStrong": "#DFE8DE",
+    "borderStrong": "#2D523E44",
+    "cardBorderStrong": "#1E6E4C52"
+  },
+  "syntax": {
+    "comment": "#556B5E",
+    "punctuation": "#46594E",
+    "property": "#1A6662",
+    "deleted": "#B53838",
+    "inserted": "#1E6E4C",
+    "tag": "#B04832",
+    "constant": "#8F5A0B",
+    "number": "#9C4E19",
+    "string": "#206944",
+    "attrName": "#8F5A0B",
+    "builtin": "#1F5680",
+    "operator": "#245C7A",
+    "variable": "#17241D",
+    "attrValue": "#206944",
+    "keyword": "#A33E2B",
+    "function": "#1F5680",
+    "className": "#82510A",
+    "regex": "#6C3E96"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/arashiyama-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/arashiyama-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chatColumn": {
+      "src": "assets/arashiyama-light-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
