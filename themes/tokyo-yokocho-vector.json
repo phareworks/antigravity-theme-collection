@@ -1,0 +1,62 @@
+{
+  "id": "tokyo-yokocho-vector",
+  "label": "Tokyo · Yokocho (Vector)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0A0914",
+    "foreground": "#F0EDF7",
+    "primary": "#F26DA8",
+    "primaryForeground": "#0A0914",
+    "codeForeground": "#63DFEA",
+    "sidebar": "#07060F",
+    "card": "#131124",
+    "homeGlow": "#F26DA830",
+    "border": "#8A86AA26",
+    "cardBorder": "#F26DA82B",
+    "link": "#74C0FC",
+    "success": "#63D6A4",
+    "warning": "#F7C266",
+    "error": "#F5717E",
+    "sidebarStrong": "#04040A",
+    "cardStrong": "#1A1730",
+    "borderStrong": "#8A86AA4A",
+    "cardBorderStrong": "#F26DA85C"
+  },
+  "syntax": {
+    "comment": "#8A86AA",
+    "punctuation": "#AAA5C8",
+    "property": "#63DFEA",
+    "deleted": "#F5717E",
+    "inserted": "#63D6A4",
+    "tag": "#F26DA8",
+    "constant": "#F7C266",
+    "number": "#F59A6E",
+    "string": "#8CE0A8",
+    "attrName": "#F7C266",
+    "builtin": "#74C0FC",
+    "operator": "#8AD8F5",
+    "variable": "#F0EDF7",
+    "attrValue": "#8CE0A8",
+    "keyword": "#F27DB4",
+    "function": "#74C0FC",
+    "className": "#FAD17E",
+    "regex": "#C89BF8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/tokyo-yokocho-vector-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/tokyo-yokocho-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/tokyo-yokocho-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

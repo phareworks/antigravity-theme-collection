@@ -1,0 +1,62 @@
+{
+  "id": "hokkaido-onsen-vector",
+  "label": "Hokkaido · Onsen & Schnee (Vector)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B1018",
+    "foreground": "#EDF2F7",
+    "primary": "#8CC4F2",
+    "primaryForeground": "#0B1018",
+    "codeForeground": "#85DBD0",
+    "sidebar": "#070B12",
+    "card": "#131B26",
+    "homeGlow": "#8CC4F22B",
+    "border": "#8BA4BF24",
+    "cardBorder": "#8CC4F229",
+    "link": "#8CC4F2",
+    "success": "#6ECF9F",
+    "warning": "#F4C373",
+    "error": "#F27C84",
+    "sidebarStrong": "#04070C",
+    "cardStrong": "#192332",
+    "borderStrong": "#8BA4BF48",
+    "cardBorderStrong": "#8CC4F259"
+  },
+  "syntax": {
+    "comment": "#8093A8",
+    "punctuation": "#9FB1C4",
+    "property": "#85DBD0",
+    "deleted": "#F27C84",
+    "inserted": "#6ECF9F",
+    "tag": "#F08F86",
+    "constant": "#F4C373",
+    "number": "#F2A66B",
+    "string": "#9AD9AA",
+    "attrName": "#F4C373",
+    "builtin": "#8CC4F2",
+    "operator": "#9FD2F2",
+    "variable": "#EDF2F7",
+    "attrValue": "#9AD9AA",
+    "keyword": "#F0938B",
+    "function": "#8CC4F2",
+    "className": "#F7D188",
+    "regex": "#CAA6F2"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hokkaido-onsen-vector-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hokkaido-onsen-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/hokkaido-onsen-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "miyajima-torii-vector",
+  "label": "Miyajima · Floating Torii (Vector)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0C0F1A",
+    "foreground": "#EFEFF5",
+    "primary": "#F0706E",
+    "primaryForeground": "#0C0F1A",
+    "codeForeground": "#7AD6CC",
+    "sidebar": "#080A12",
+    "card": "#141929",
+    "homeGlow": "#F0706E2E",
+    "border": "#8B96B524",
+    "cardBorder": "#F0706E2B",
+    "link": "#82BCF2",
+    "success": "#69CF9E",
+    "warning": "#F4C272",
+    "error": "#F2787E",
+    "sidebarStrong": "#05060D",
+    "cardStrong": "#1B2136",
+    "borderStrong": "#8B96B548",
+    "cardBorderStrong": "#F0706E59"
+  },
+  "syntax": {
+    "comment": "#848EA8",
+    "punctuation": "#A2ABC2",
+    "property": "#7AD6CC",
+    "deleted": "#F2787E",
+    "inserted": "#69CF9E",
+    "tag": "#F0706E",
+    "constant": "#F4C272",
+    "number": "#F29E6E",
+    "string": "#96DAA8",
+    "attrName": "#F4C272",
+    "builtin": "#82BCF2",
+    "operator": "#9ACBF2",
+    "variable": "#EFEFF5",
+    "attrValue": "#96DAA8",
+    "keyword": "#F27E7C",
+    "function": "#82BCF2",
+    "className": "#F7CF86",
+    "regex": "#C8A3F2"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/miyajima-torii-vector-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/miyajima-torii-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/miyajima-torii-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
