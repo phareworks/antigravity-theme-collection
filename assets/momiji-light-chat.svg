@@ -1,36 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
   <style>
-    @keyframes ml { 0% { transform:translate(0,-40px) rotate(0deg); opacity:0; } 12% { opacity:0.74; } 55% { transform:translate(48px,520px) rotate(170deg); opacity:0.6; } 100% { transform:translate(16px,1040px) rotate(330deg); opacity:0; } }
-    .m1 { animation: ml 19s linear infinite; }
-    .m2 { animation: ml 24s linear infinite -8s; }
+    @keyframes dl { 0% { transform:translate(0,-40px) rotate(0deg); opacity:0; } 12% { opacity:0.65; } 55% { transform:translate(46px,520px) rotate(175deg); opacity:0.52; } 100% { transform:translate(14px,1040px) rotate(340deg); opacity:0; } }
+    @keyframes dr { 0% { transform:translate(0,-40px) rotate(25deg); opacity:0; } 12% { opacity:0.62; } 55% { transform:translate(-48px,500px) rotate(-170deg); opacity:0.5; } 100% { transform:translate(-16px,1040px) rotate(-330deg); opacity:0; } }
+    .pl { animation: dl 20s linear infinite; }
+    .pr { animation: dr 22s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  
   <defs>
-    <radialGradient id="aL" cx="0%" cy="20%" r="34%"><stop offset="0%" stop-color="#E86F51" stop-opacity="0.16"/><stop offset="100%" stop-color="#FBF5EE" stop-opacity="0"/></radialGradient>
-    <radialGradient id="aR" cx="100%" cy="80%" r="34%"><stop offset="0%" stop-color="#F2B644" stop-opacity="0.12"/><stop offset="100%" stop-color="#FBF5EE" stop-opacity="0"/></radialGradient>
-    
-    <g id="mjclightLeafA"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#BA2E24"/></g>
-    <g id="mjclightLeafB"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#D95D28"/></g>
-    <g id="mjclightLeafC"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#C88A1E"/></g>
-    
+    <radialGradient id="gL" cx="0%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#E07850" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FBF5EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gR" cx="100%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#C88A1E" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FBF5EE" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect x="0" y="0" width="1600" height="1000" fill="#FBF5EE"/>
-  <rect x="0" y="0" width="1600" height="1000" fill="url(#aL)"/>
-  <rect x="0" y="0" width="1600" height="1000" fill="url(#aR)"/>
-  <use href="#mjclightLeafB" transform="translate(80.4,61.3) rotate(198) scale(0.77)" opacity="0.88"/>
-<use href="#mjclightLeafA" transform="translate(25.8,63.0) rotate(224) scale(0.84)" opacity="0.91"/>
-<use href="#mjclightLeafA" transform="translate(54.6,37.0) rotate(47) scale(0.64)" opacity="0.89"/>
-<use href="#mjclightLeafB" transform="translate(78.0,66.9) rotate(227) scale(0.71)" opacity="0.82"/>
-<use href="#mjclightLeafC" transform="translate(64.4,52.0) rotate(278) scale(0.83)" opacity="0.82"/>
-<use href="#mjclightLeafA" transform="translate(38.9,52.8) rotate(289) scale(0.63)" opacity="0.85"/>
-  <use href="#mjclightLeafB" transform="translate(1557.3,69.4) rotate(307) scale(0.86)" opacity="0.84"/>
-<use href="#mjclightLeafA" transform="translate(1541.5,35.1) rotate(134) scale(0.92)" opacity="0.88"/>
-<use href="#mjclightLeafC" transform="translate(1528.4,52.9) rotate(110) scale(0.66)" opacity="0.78"/>
-<use href="#mjclightLeafA" transform="translate(1544.7,75.7) rotate(31) scale(0.78)" opacity="0.97"/>
-<use href="#mjclightLeafC" transform="translate(1511.6,44.1) rotate(103) scale(0.68)" opacity="0.96"/>
-<use href="#mjclightLeafC" transform="translate(1540.4,78.8) rotate(152) scale(0.6)" opacity="0.89"/>
-  <g class="m1"><use href="#mjclightLeafA" transform="translate(86,0) scale(0.85)"/></g>
-  <g class="m2"><use href="#mjclightLeafC" transform="translate(1510,0) scale(0.8)"/></g>
-  <g class="m2" style="animation-delay:-12s"><use href="#mjclightLeafB" transform="translate(164,0) scale(0.75)"/></g>
-  <g class="m1" style="animation-delay:-7s"><use href="#mjclightLeafA" transform="translate(1432,0) scale(0.75)"/></g>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gL)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gR)"/>
+  <g class="pl" style="animation-duration:17s;animation-delay:-17.9s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#BA3228" transform="translate(221,0) rotate(208) scale(0.71)"/></g><g class="pl" style="animation-duration:21s;animation-delay:-11.8s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D96A28" transform="translate(211,0) rotate(297) scale(0.84)"/></g><g class="pl" style="animation-duration:25s;animation-delay:-13.3s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#BA3228" transform="translate(74,0) rotate(320) scale(0.79)"/></g><g class="pl" style="animation-duration:25s;animation-delay:-3.9s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D96A28" transform="translate(102,0) rotate(321) scale(0.89)"/></g><g class="pl" style="animation-duration:17s;animation-delay:-8.5s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#BA3228" transform="translate(208,0) rotate(41) scale(0.92)"/></g><g class="pr" style="animation-duration:17s;animation-delay:-16.2s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D96A28" transform="translate(1534,0) rotate(48) scale(0.72)"/></g><g class="pr" style="animation-duration:21s;animation-delay:-6.2s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#BA3228" transform="translate(1397,0) rotate(145) scale(1.01)"/></g><g class="pr" style="animation-duration:17s;animation-delay:-14.6s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D96A28" transform="translate(1455,0) rotate(60) scale(0.77)"/></g><g class="pr" style="animation-duration:25s;animation-delay:-15.2s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#BA3228" transform="translate(1518,0) rotate(112) scale(0.81)"/></g><g class="pr" style="animation-duration:25s;animation-delay:-14.0s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D96A28" transform="translate(1415,0) rotate(330) scale(0.71)"/></g>
 </svg>

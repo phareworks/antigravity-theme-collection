@@ -1,21 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
   <style>
-    @keyframes gp { 0%,100% { opacity:0.45; } 50% { opacity:0.86; } }
-    .gp { animation: gp 11s ease-in-out infinite; }
+    @keyframes mv { 0% { transform:translate(0,18px); opacity:0; } 25% { opacity:0.75; } 75% { opacity:0.55; } 100% { transform:translate(10px,-72px); opacity:0; } }
+    .mt { animation: mv 16s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  
   <defs>
-    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#B88E3C"/><stop offset="50%" stop-color="#F7DE94"/><stop offset="100%" stop-color="#A67E32"/>
-    </linearGradient>
-    <radialGradient id="gL" cx="0%" cy="20%" r="30%"><stop offset="0%" stop-color="#E6BE68" stop-opacity="0.09"/><stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/></radialGradient>
-    <radialGradient id="gR" cx="100%" cy="82%" r="30%"><stop offset="0%" stop-color="#E6BE68" stop-opacity="0.09"/><stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gL" cx="0%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#E6BE68" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gR" cx="100%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#B88E3C" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect x="0" y="0" width="1600" height="1000" fill="#0B0B0D"/>
   <rect x="0" y="0" width="1600" height="1000" fill="url(#gL)"/>
   <rect x="0" y="0" width="1600" height="1000" fill="url(#gR)"/>
-  <g class="gp" fill="none" stroke="url(#gl)" stroke-width="1.5" stroke-linecap="round">
-    <path d="M-10,140 L92,186 L138,142 L208,214 M92,186 L68,298"/>
-    <path d="M1610,842 L1502,798 L1456,858 L1384,792 M1502,798 L1532,684"/>
-  </g>
+  <circle class="mt" cx="77" cy="687" r="1.8" fill="#F7DE94" style="animation-duration:16s;animation-delay:-5.4s"/><circle class="mt" cx="1534" cy="871" r="1.4" fill="#F7DE94" style="animation-duration:16s;animation-delay:-13.2s"/><circle class="mt" cx="54" cy="625" r="2.3" fill="#F7DE94" style="animation-duration:24s;animation-delay:-5.3s"/><circle class="mt" cx="54" cy="663" r="1.8" fill="#F7DE94" style="animation-duration:20s;animation-delay:-10.4s"/><circle class="mt" cx="88" cy="775" r="1.8" fill="#F7DE94" style="animation-duration:20s;animation-delay:-13.3s"/><circle class="mt" cx="142" cy="346" r="1.8" fill="#F7DE94" style="animation-duration:16s;animation-delay:-10.2s"/><circle class="mt" cx="129" cy="489" r="1.8" fill="#F7DE94" style="animation-duration:20s;animation-delay:-8.7s"/><circle class="mt" cx="146" cy="374" r="2.3" fill="#F7DE94" style="animation-duration:20s;animation-delay:-10.9s"/><circle class="mt" cx="1444" cy="835" r="2.3" fill="#F7DE94" style="animation-duration:24s;animation-delay:-16.4s"/><circle class="mt" cx="155" cy="502" r="1.8" fill="#F7DE94" style="animation-duration:12s;animation-delay:-1.3s"/>
 </svg>

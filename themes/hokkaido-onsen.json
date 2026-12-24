@@ -44,7 +44,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hokkaido-onsen-home.svg",
+      "src": "assets/hokkaido-onsen-home.webp",
       "rendering": "auto",
       "opacity": 1
     },

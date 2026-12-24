@@ -44,7 +44,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/kyoto-shrine-light-home.svg",
+      "src": "assets/kyoto-shrine-light-home.webp",
       "rendering": "auto",
       "opacity": 1
     },

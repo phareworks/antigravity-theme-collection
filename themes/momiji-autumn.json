@@ -44,7 +44,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/momiji-dark-home.svg",
+      "src": "assets/momiji-autumn-home.webp",
       "rendering": "auto",
       "opacity": 1
     },

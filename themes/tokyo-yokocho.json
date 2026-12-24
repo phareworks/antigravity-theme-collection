@@ -44,7 +44,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/tokyo-yokocho-home.svg",
+      "src": "assets/tokyo-yokocho-home.webp",
       "rendering": "auto",
       "opacity": 1
     },

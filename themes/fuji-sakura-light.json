@@ -44,7 +44,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/fuji-dawn-home.svg",
+      "src": "assets/fuji-sakura-light-home.webp",
       "rendering": "auto",
       "opacity": 1
     },

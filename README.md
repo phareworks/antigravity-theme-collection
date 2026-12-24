@@ -1,66 +1,67 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="Nihon Theme Pack Logo" width="96" height="96" />
+  <img src="assets/logo.svg" alt="Nihon Theme Pack Logo" width="92" height="92" />
 </p>
 
-<h1 align="center">Nihon v3.0 — Japanese Theme Pack for Google Antigravity</h1>
+<h1 align="center">Nihon v4.0 — Painterly Japanese Theme Pack for Google Antigravity</h1>
 
 <p align="center">
-  <strong>14 WCAG AA-verified themes</strong>: 5 automatic Dark/Light day–night pairs, 3 solo dark moods, and a side-by-side <strong>Pure SVG vs. Painterly WebP</strong> comparison for Mount Fuji &amp; Sakura.
+  <strong>13 museum-grade, WCAG AA-verified themes</strong>: 5 automatic Dark/Light day–night pairs + 3 solo dark moods, featuring <strong>1920×1080 painterly WebP Home wallpapers</strong> seamlessly blended into each palette and <strong>ultra-clean CSS-animated particle SVGs</strong> for Chat.
 </p>
 
 ---
 
 ## 5 Automatic Day / Night Pairs
 
-Shared preset labels automatically follow your macOS / Antigravity **Dark / Light** appearance mode:
+Shared preset labels automatically switch between **Night** and **Day** with your macOS / Antigravity appearance mode:
 
 | Preset Label | Dark Scene (`#bg`) | Light Scene (`#bg`) |
 | :--- | :--- | :--- |
-| **Mount Fuji · Sakura** | Moonlit Fuji, flying cranes, 5-petal Sakura, Torii, Chureito pagoda & drifting *tōrō nagashi* lanterns (`#0D0E18`) | Hokusai Ukiyo-e *Morgenrot*, *aizome*-indigo Fuji & Kanagawa waves on warm *washi* (`#FAF5EE`) |
-| **Kyoto · Schrein** | Yasaka pagoda, Fushimi-Inari alley, *chōchin* lanterns, puddle ripples & 3-layer rain (`#0B0F14`) | Golden morning mist filtering through vermilion Fushimi-Inari Torii & cedars (`#F9F4EC`) |
-| **Arashiyama · Bambus** | Three-layer moonlit bamboo grove, *taiko-bashi* bridge, swimming Koi & fireflies (`#08110E`) | Sunlit emerald bamboo forest with diagonal sunbeams (`#F4F7F3`) |
-| **Tokyo · Yokocho** | Rainy Shinjuku alley, Tokyo Tower beacon, vertical neon signs & ramen steam (`#0A0914`) | 1986 **City Pop** (Hiroshi Nagai style): pastel sky, Tokyo Bay, palm silhouettes & retro clouds (`#FAF4F8`) |
-| **Momiji · Herbst** | Moonlit autumn maple leaves (*momiji*) drifting over a vermilion temple bridge (`#120B0B`) | Warm sunlit autumn maple foliage & golden mist (`#FBF5EE`) |
+| **Mount Fuji · Sakura** | Moonlit Mount Fuji, Lake Kawaguchiko, Torii, Chureito pagoda & sakura (`#0D0E18`) | Ukiyo-e woodblock *Morgenrot*, indigo Fuji & Kanagawa waves on *washi* (`#FAF5EE`) |
+| **Kyoto · Schrein** | Rainy midnight Gion alley, Yasaka pagoda & glowing *chōchin* lanterns (`#0B0F14`) | Sunlit Fushimi-Inari vermilion Torii winding through misty cedars (`#F9F4EC`) |
+| **Arashiyama · Bambus** | Moonlit emerald bamboo grove, arched vermilion bridge & fireflies (`#08110E`) | Luminous golden-morning bamboo grove & misty stone path (`#F4F7F3`) |
+| **Tokyo · Yokocho** | Rainy midnight Shinjuku Omoide Yokocho alley & neon reflections (`#0A0914`) | 1986 **City Pop** (Hiroshi Nagai style): Tokyo Bay, Tokyo Tower, pool & palms (`#FAF4F8`) |
+| **Momiji · Herbst** | Moonlit crimson maples overhanging a vermilion temple bridge (`#120B0B`) | Warm sunlit autumn maple canopy & reflective stream (`#FBF5EE`) |
 
 ## 3 Solo Dark Themes
 
 | Preset Label | `#bg` | Primary | Mood |
 | :--- | :--- | :--- | :--- |
-| **Hokkaido · Onsen & Schnee** | `#0B1018` | `#8CC4F2` | Steaming *rotenburo* hot spring, snowy cedars, stone lanterns & 42 falling snowflakes |
-| **Kintsugi · Sumi & Gold** | `#0B0B0D` | `#E6BE68` | Minimalist sumi-ink black with subtly pulsing golden lacquer seams & fine gold dust |
-| **Miyajima · Floating Torii** | `#0C0F1A` | `#F0706E` | Iconic *ryōbu-torii* in the Seto Inland Sea at dusk with drifting *tōrō nagashi* lanterns |
-
-## 3A vs 3B Comparison (Mount Fuji · Sakura)
-
-| Variant | Home Surface | Chat Surface |
-| :--- | :--- | :--- |
-| **`Mount Fuji · Sakura`** (3A) | Pure animated vector SVG (`39 KB`, crisp on any DPI, drifting water lanterns & petals) | Animated SVG Sakura margins |
-| **`Mount Fuji · Sakura (Painterly)`** (3B) | Lush 1920×1080 painterly WebP artwork (`131 KB`, blended into `#0D0E18`) | Animated SVG Sakura margins |
+| **Hokkaido · Onsen & Schnee** | `#0B1018` | `#8CC4F2` | Steaming outdoor *rotenburo* hot spring, snowy cedars & warm wood lantern |
+| **Kintsugi · Sumi & Gold** | `#0B0B0D` | `#E6BE68` | Matte sumi-black ceramic lacquer repaired with shimmering 24k gold-leaf veins |
+| **Miyajima · Floating Torii** | `#0C0F1A` | `#F0706E` | Iconic *ryōbu-torii* in the Seto Inland Sea at twilight with floating *tōrō nagashi* |
 
 ---
 
-## Previews
+## Gallery
 
-### Mount Fuji · Sakura — Painterly WebP (3B) vs. Pure Animated SVG (3A)
-![Mount Fuji Sakura Painterly](assets/fuji-sakura-painterly-home.webp)
-![Mount Fuji Sakura SVG](assets/fuji-sakura-home.svg)
+### Mount Fuji · Sakura (Dark / Light)
+![Mount Fuji Sakura Dark](assets/fuji-sakura-home.webp)
+![Mount Fuji Sakura Light](assets/fuji-sakura-light-home.webp)
+
+### Kyoto · Schrein (Dark / Light)
+![Kyoto Shrine Dark](assets/kyoto-shrine-home.webp)
+![Kyoto Shrine Light](assets/kyoto-shrine-light-home.webp)
+
+### Arashiyama · Bambus (Dark / Light)
+![Arashiyama Bamboo Dark](assets/arashiyama-bamboo-home.webp)
+![Arashiyama Bamboo Light](assets/arashiyama-bamboo-light-home.webp)
+
+### Tokyo · Yokocho (Dark) & 1986 City Pop (Light)
+![Tokyo Yokocho Dark](assets/tokyo-yokocho-home.webp)
+![Tokyo City Pop Light](assets/tokyo-yokocho-light-home.webp)
 
 ### Momiji · Herbst (Dark / Light)
-![Momiji Dark](assets/momiji-dark-home.svg)
-![Momiji Light](assets/momiji-light-home.svg)
+![Momiji Autumn Dark](assets/momiji-autumn-home.webp)
+![Momiji Autumn Light](assets/momiji-autumn-light-home.webp)
 
 ### Hokkaido · Onsen & Schnee
-![Hokkaido Onsen](assets/hokkaido-onsen-home.svg)
+![Hokkaido Onsen](assets/hokkaido-onsen-home.webp)
 
 ### Kintsugi · Sumi & Gold
-![Kintsugi Gold](assets/kintsugi-gold-home.svg)
+![Kintsugi Gold](assets/kintsugi-gold-home.webp)
 
 ### Miyajima · Floating Torii
-![Miyajima Floating Torii](assets/miyajima-torii-home.svg)
-
-### Tokyo · City Pop (Light) & Neon-Yokocho (Dark)
-![Tokyo City Pop](assets/tokyo-citypop-light-home.svg)
-![Tokyo Neon-Yokocho](assets/tokyo-yokocho-home.svg)
+![Miyajima Floating Torii](assets/miyajima-torii-home.webp)
 
 ---
 
@@ -90,6 +91,7 @@ git clone https://github.com/phareworks/nihon-themes.git ~/.gemini/config/plugin
 
 ## Technical Highlights
 
-- **40 pure CSS-animated SVGs** + **1 optimized painterly WebP** — zero JavaScript, zero `feGaussianBlur` filters, full `@media (prefers-reduced-motion: reduce)` support.
-- **WCAG AA verified** — every UI & Prism syntax token across all 14 themes passes contrast requirements (`>= 4.5:1` body/primary, `>= 3:1` accents/comments).
+- **13 painterly 1920×1080 `.webp` wallpapers** (97–298 KB each) with smoothstep bottom blends matching each theme's exact background color.
+- **Ultra-clean animated chat overlays** — zero distracting vector buildings in your reading pane; only subtle margin particles (sakura/momiji petals, fine rain, snow, fireflies, gold dust) honoring `@media (prefers-reduced-motion: reduce)`.
+- **WCAG AA verified** — every UI & Prism syntax token across all 13 themes passes contrast thresholds (`>= 4.5:1` body/primary, `>= 3:1` accents/comments).
 - **MIT License** — Copyright (c) 2026 [PhareWorks](https://github.com/phareworks).

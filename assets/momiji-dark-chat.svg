@@ -1,36 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
   <style>
-    @keyframes ml { 0% { transform:translate(0,-40px) rotate(0deg); opacity:0; } 12% { opacity:0.74; } 55% { transform:translate(48px,520px) rotate(170deg); opacity:0.6; } 100% { transform:translate(16px,1040px) rotate(330deg); opacity:0; } }
-    .m1 { animation: ml 19s linear infinite; }
-    .m2 { animation: ml 24s linear infinite -8s; }
+    @keyframes dl { 0% { transform:translate(0,-40px) rotate(0deg); opacity:0; } 12% { opacity:0.65; } 55% { transform:translate(46px,520px) rotate(175deg); opacity:0.52; } 100% { transform:translate(14px,1040px) rotate(340deg); opacity:0; } }
+    @keyframes dr { 0% { transform:translate(0,-40px) rotate(25deg); opacity:0; } 12% { opacity:0.62; } 55% { transform:translate(-48px,500px) rotate(-170deg); opacity:0.5; } 100% { transform:translate(-16px,1040px) rotate(-330deg); opacity:0; } }
+    .pl { animation: dl 20s linear infinite; }
+    .pr { animation: dr 22s linear infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  
   <defs>
-    <radialGradient id="aL" cx="0%" cy="20%" r="34%"><stop offset="0%" stop-color="#E86F51" stop-opacity="0.15"/><stop offset="100%" stop-color="#120B0B" stop-opacity="0"/></radialGradient>
-    <radialGradient id="aR" cx="100%" cy="80%" r="34%"><stop offset="0%" stop-color="#F2B644" stop-opacity="0.11"/><stop offset="100%" stop-color="#120B0B" stop-opacity="0"/></radialGradient>
-    
-    <g id="mjcdarkLeafA"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#D94136"/></g>
-    <g id="mjcdarkLeafB"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#E86F3A"/></g>
-    <g id="mjcdarkLeafC"><path d="M0,4 L-1,1 L-9,4 L-5,-1 L-15,-4 L-6,-6 L-12,-14 L-4,-9 L-4,-19 L0,-11 L4,-19 L4,-9 L12,-14 L6,-6 L15,-4 L5,-1 L9,4 L1,1 Z" fill="#F2B644"/></g>
-    
+    <radialGradient id="gL" cx="0%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#E86F51" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#120B0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gR" cx="100%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#F2B644" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#120B0B" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect x="0" y="0" width="1600" height="1000" fill="#120B0B"/>
-  <rect x="0" y="0" width="1600" height="1000" fill="url(#aL)"/>
-  <rect x="0" y="0" width="1600" height="1000" fill="url(#aR)"/>
-  <use href="#mjcdarkLeafA" transform="translate(62.7,52.1) rotate(350) scale(0.8)" opacity="0.94"/>
-<use href="#mjcdarkLeafC" transform="translate(58.1,56.2) rotate(94) scale(0.93)" opacity="0.81"/>
-<use href="#mjcdarkLeafB" transform="translate(33.5,41.3) rotate(243) scale(0.71)" opacity="0.89"/>
-<use href="#mjcdarkLeafA" transform="translate(57.5,56.5) rotate(48) scale(0.6)" opacity="0.84"/>
-<use href="#mjcdarkLeafC" transform="translate(57.4,70.5) rotate(112) scale(0.77)" opacity="0.95"/>
-<use href="#mjcdarkLeafC" transform="translate(54.5,56.0) rotate(114) scale(0.93)" opacity="0.92"/>
-  <use href="#mjcdarkLeafC" transform="translate(1533.9,65.2) rotate(244) scale(0.92)" opacity="0.82"/>
-<use href="#mjcdarkLeafC" transform="translate(1541.8,56.5) rotate(314) scale(0.76)" opacity="0.9"/>
-<use href="#mjcdarkLeafA" transform="translate(1559.0,55.6) rotate(51) scale(0.8)" opacity="0.83"/>
-<use href="#mjcdarkLeafC" transform="translate(1540.4,58.3) rotate(60) scale(0.77)" opacity="0.83"/>
-<use href="#mjcdarkLeafC" transform="translate(1547.3,58.2) rotate(137) scale(0.87)" opacity="0.86"/>
-<use href="#mjcdarkLeafB" transform="translate(1573.7,61.7) rotate(240) scale(0.69)" opacity="0.81"/>
-  <g class="m1"><use href="#mjcdarkLeafA" transform="translate(86,0) scale(0.85)"/></g>
-  <g class="m2"><use href="#mjcdarkLeafC" transform="translate(1510,0) scale(0.8)"/></g>
-  <g class="m2" style="animation-delay:-12s"><use href="#mjcdarkLeafB" transform="translate(164,0) scale(0.75)"/></g>
-  <g class="m1" style="animation-delay:-7s"><use href="#mjcdarkLeafA" transform="translate(1432,0) scale(0.75)"/></g>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gL)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gR)"/>
+  <g class="pl" style="animation-duration:21s;animation-delay:-17.8s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D94A38" transform="translate(209,0) rotate(304) scale(0.96)"/></g><g class="pl" style="animation-duration:17s;animation-delay:-4.5s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#E87A3E" transform="translate(47,0) rotate(137) scale(0.89)"/></g><g class="pl" style="animation-duration:25s;animation-delay:-7.6s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D94A38" transform="translate(169,0) rotate(11) scale(1.1)"/></g><g class="pl" style="animation-duration:17s;animation-delay:-9.2s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#E87A3E" transform="translate(66,0) rotate(103) scale(1.1)"/></g><g class="pl" style="animation-duration:17s;animation-delay:-11.7s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D94A38" transform="translate(166,0) rotate(37) scale(0.87)"/></g><g class="pr" style="animation-duration:21s;animation-delay:-11.2s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#E87A3E" transform="translate(1423,0) rotate(216) scale(0.74)"/></g><g class="pr" style="animation-duration:25s;animation-delay:-3.3s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D94A38" transform="translate(1472,0) rotate(292) scale(1.15)"/></g><g class="pr" style="animation-duration:17s;animation-delay:-4.5s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#E87A3E" transform="translate(1460,0) rotate(208) scale(1.06)"/></g><g class="pr" style="animation-duration:17s;animation-delay:-12.2s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#D94A38" transform="translate(1507,0) rotate(55) scale(0.96)"/></g><g class="pr" style="animation-duration:21s;animation-delay:-17.9s"><path d="M0,3 L-1,0.5 L-7,3 L-4,-1 L-11,-3 L-4,-5 L-9,-10 L-3,-7 L-3,-14 L0,-8 L3,-14 L3,-7 L9,-10 L4,-5 L11,-3 L4,-1 L7,3 L1,0.5 Z" fill="#E87A3E" transform="translate(1446,0) rotate(320) scale(0.76)"/></g>
 </svg>

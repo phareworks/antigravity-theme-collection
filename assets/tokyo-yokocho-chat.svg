@@ -1,37 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
   <style>
-    @keyframes np { 0%,100% { opacity:0.65; } 50% { opacity:1; } }
-    @keyframes rr { 0% { transform:translate(0,-120px); opacity:0; } 15% { opacity:0.32; } 85% { opacity:0.24; } 100% { transform:translate(-76px,1060px); opacity:0; } }
-    .hl { animation: np 10s ease-in-out infinite; }
-    .hr { animation: np 13s ease-in-out infinite -4s; }
-    .rn { animation: rr 3.0s linear infinite; }
+    @keyframes rn { 0% { transform:translate(0,-120px); opacity:0; } 14% { opacity:0.32; } 86% { opacity:0.22; } 100% { transform:translate(-76px,1060px); opacity:0; } }
+    .ra { animation: rn 2.9s linear infinite; }
+    .rb { animation: rn 3.8s linear infinite -1.6s; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  
   <defs>
-    <radialGradient id="pL" cx="0%" cy="22%" r="34%"><stop offset="0%" stop-color="#F26DA8" stop-opacity="0.15"/><stop offset="100%" stop-color="#0A0914" stop-opacity="0"/></radialGradient>
-    <radialGradient id="cR" cx="100%" cy="76%" r="34%"><stop offset="0%" stop-color="#63DFEA" stop-opacity="0.13"/><stop offset="100%" stop-color="#0A0914" stop-opacity="0"/></radialGradient>
-    <radialGradient id="pinkGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#F26DA8" stop-opacity="0.28"/><stop offset="100%" stop-color="#0A0914" stop-opacity="0"/></radialGradient>
-    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#63DFEA" stop-opacity="0.26"/><stop offset="100%" stop-color="#0A0914" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gL" cx="0%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#F26DA8" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#0A0914" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gR" cx="100%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#63DFEA" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0A0914" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect x="0" y="0" width="1600" height="1000" fill="#0A0914"/>
-  <rect class="hl" x="0" y="0" width="1600" height="1000" fill="url(#pL)"/>
-  <rect class="hr" x="0" y="0" width="1600" height="1000" fill="url(#cR)"/>
-  <g opacity="0.52">
-    
-        <g class="hl">
-          <ellipse cx="41.0" cy="843.0" rx="78" ry="106" fill="url(#pinkGlow)"/>
-          <rect x="26" y="784" width="30" height="118" rx="4" fill="#120D1E" stroke="#F26DA8" stroke-width="2.2"/>
-          <text x="41.0" y="825.8" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="19" fill="#F26DA8">東</text><text x="41.0" y="871.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="19" fill="#F26DA8">京</text>
-        </g>
-    
-        <g class="hr">
-          <ellipse cx="1559.0" cy="843.0" rx="78" ry="106" fill="url(#cyanGlow)"/>
-          <rect x="1544" y="784" width="30" height="118" rx="4" fill="#0D1522" stroke="#63DFEA" stroke-width="2.2"/>
-          <text x="1559.0" y="825.8" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="19" fill="#63DFEA">珈</text><text x="1559.0" y="871.1" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="19" fill="#63DFEA">琲</text>
-        </g>
-  </g>
-  <g class="rn" stroke="#63DFEA" stroke-linecap="round" stroke-width="1">
-    <line x1="88" y1="0" x2="76" y2="58"/><line x1="176" y1="54" x2="164" y2="112"/>
-    <line x1="1434" y1="22" x2="1422" y2="80"/><line x1="1522" y1="68" x2="1510" y2="126"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gL)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gR)"/>
+  <g stroke-linecap="round">
+    <g class="ra" stroke="#63DFEA" stroke-width="1.1"><line x1="1486" y1="83" x2="1474" y2="147"/><line x1="1424" y1="18" x2="1412" y2="82"/><line x1="1443" y1="97" x2="1431" y2="161"/><line x1="1508" y1="92" x2="1496" y2="156"/><line x1="71" y1="25" x2="59" y2="89"/><line x1="86" y1="74" x2="74" y2="138"/><line x1="174" y1="69" x2="162" y2="133"/></g>
+    <g class="rb" stroke="#F26DA8" stroke-width="0.95"><line x1="1400" y1="26" x2="1390" y2="78"/><line x1="1484" y1="-6" x2="1474" y2="46"/><line x1="146" y1="80" x2="136" y2="132"/><line x1="1502" y1="-9" x2="1492" y2="43"/><line x1="139" y1="44" x2="129" y2="96"/><line x1="1514" y1="4" x2="1504" y2="56"/><line x1="1396" y1="39" x2="1386" y2="91"/></g>
   </g>
 </svg>

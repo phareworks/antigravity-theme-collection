@@ -44,7 +44,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/miyajima-torii-home.svg",
+      "src": "assets/miyajima-torii-home.webp",
       "rendering": "auto",
       "opacity": 1
     },

@@ -1,19 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
   <style>
-    @keyframes se { 0% { transform:translate(0,-30px); opacity:0; } 15% { opacity:0.65; } 85% { opacity:0.5; } 100% { transform:translate(-34px,1040px); opacity:0; } }
-    .s1 { animation: se 16s linear infinite; }
-    .s2 { animation: se 22s linear infinite -7s; }
+    @keyframes mv { 0% { transform:translate(0,-30px); opacity:0; } 15% { opacity:0.65; } 85% { opacity:0.5; } 100% { transform:translate(-36px,1040px); opacity:0; } }
+    .mt { animation: mv 16s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  
   <defs>
-    <radialGradient id="iL" cx="0%" cy="20%" r="34%"><stop offset="0%" stop-color="#8CC4F2" stop-opacity="0.12"/><stop offset="100%" stop-color="#0B1018" stop-opacity="0"/></radialGradient>
-    <radialGradient id="wR" cx="100%" cy="80%" r="34%"><stop offset="0%" stop-color="#F2A65A" stop-opacity="0.09"/><stop offset="100%" stop-color="#0B1018" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gL" cx="0%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#8CC4F2" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0B1018" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gR" cx="100%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#F2A65A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1018" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect x="0" y="0" width="1600" height="1000" fill="#0B1018"/>
-  <rect x="0" y="0" width="1600" height="1000" fill="url(#iL)"/>
-  <rect x="0" y="0" width="1600" height="1000" fill="url(#wR)"/>
-  <g fill="#E8F2FC">
-    <circle class="s1" cx="72" cy="0" r="2.2"/><circle class="s2" cx="164" cy="0" r="1.8"/><circle class="s1" cx="220" cy="0" r="2" style="animation-delay:-9s"/>
-    <circle class="s1" cx="1528" cy="0" r="2.2" style="animation-delay:-3s"/><circle class="s2" cx="1434" cy="0" r="1.8" style="animation-delay:-11s"/><circle class="s1" cx="1376" cy="0" r="2" style="animation-delay:-5s"/>
-  </g>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gL)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gR)"/>
+  <circle class="mt" cx="1475" cy="10" r="1.8" fill="#E8F2FC" style="animation-duration:24s;animation-delay:-2.8s"/><circle class="mt" cx="163" cy="2" r="2.3" fill="#E8F2FC" style="animation-duration:16s;animation-delay:-3.8s"/><circle class="mt" cx="1462" cy="-26" r="1.4" fill="#E8F2FC" style="animation-duration:16s;animation-delay:-1.4s"/><circle class="mt" cx="1378" cy="17" r="1.8" fill="#E8F2FC" style="animation-duration:24s;animation-delay:-17.4s"/><circle class="mt" cx="1506" cy="14" r="1.4" fill="#E8F2FC" style="animation-duration:20s;animation-delay:-17.6s"/><circle class="mt" cx="231" cy="21" r="1.4" fill="#E8F2FC" style="animation-duration:24s;animation-delay:-15.1s"/><circle class="mt" cx="1455" cy="1" r="1.4" fill="#E8F2FC" style="animation-duration:16s;animation-delay:-6.0s"/><circle class="mt" cx="162" cy="19" r="1.4" fill="#E8F2FC" style="animation-duration:16s;animation-delay:-5.9s"/><circle class="mt" cx="210" cy="-23" r="2.3" fill="#E8F2FC" style="animation-duration:24s;animation-delay:-7.9s"/><circle class="mt" cx="1419" cy="29" r="1.4" fill="#E8F2FC" style="animation-duration:24s;animation-delay:-12.7s"/><circle class="mt" cx="1496" cy="-10" r="1.8" fill="#E8F2FC" style="animation-duration:24s;animation-delay:-13.2s"/><circle class="mt" cx="1408" cy="-30" r="1.8" fill="#E8F2FC" style="animation-duration:12s;animation-delay:-8.1s"/><circle class="mt" cx="1424" cy="5" r="2.3" fill="#E8F2FC" style="animation-duration:12s;animation-delay:-14.7s"/><circle class="mt" cx="1528" cy="23" r="1.8" fill="#E8F2FC" style="animation-duration:20s;animation-delay:-4.3s"/><circle class="mt" cx="120" cy="-20" r="1.4" fill="#E8F2FC" style="animation-duration:16s;animation-delay:-4.0s"/><circle class="mt" cx="137" cy="13" r="2.3" fill="#E8F2FC" style="animation-duration:16s;animation-delay:-10.7s"/>
 </svg>

@@ -1,10 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice">
-  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <style>
+    @keyframes mv { 0% { transform:translate(0,18px); opacity:0; } 25% { opacity:0.75; } 75% { opacity:0.55; } 100% { transform:translate(10px,-72px); opacity:0; } }
+    .mt { animation: mv 16s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  
   <defs>
-    <radialGradient id="cL" cx="0%" cy="22%" r="34%"><stop offset="0%" stop-color="#F0706E" stop-opacity="0.14"/><stop offset="100%" stop-color="#0C0F1A" stop-opacity="0"/></radialGradient>
-    <radialGradient id="cR" cx="100%" cy="78%" r="34%"><stop offset="0%" stop-color="#7AD6CC" stop-opacity="0.1"/><stop offset="100%" stop-color="#0C0F1A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gL" cx="0%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#F0706E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0C0F1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gR" cx="100%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#7AD6CC" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0C0F1A" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect x="0" y="0" width="1600" height="1000" fill="#0C0F1A"/>
-  <rect x="0" y="0" width="1600" height="1000" fill="url(#cL)"/>
-  <rect x="0" y="0" width="1600" height="1000" fill="url(#cR)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gL)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#gR)"/>
+  <circle class="mt" cx="116" cy="666" r="1.8" fill="#FFE0A3" style="animation-duration:24s;animation-delay:-11.2s"/><circle class="mt" cx="133" cy="333" r="1.8" fill="#FFE0A3" style="animation-duration:12s;animation-delay:-14.0s"/><circle class="mt" cx="158" cy="147" r="2.3" fill="#FFE0A3" style="animation-duration:24s;animation-delay:-10.4s"/><circle class="mt" cx="1528" cy="427" r="1.4" fill="#FFE0A3" style="animation-duration:16s;animation-delay:-3.9s"/><circle class="mt" cx="192" cy="695" r="1.4" fill="#FFE0A3" style="animation-duration:20s;animation-delay:-7.8s"/><circle class="mt" cx="1514" cy="736" r="1.8" fill="#FFE0A3" style="animation-duration:12s;animation-delay:-3.3s"/><circle class="mt" cx="1551" cy="664" r="1.8" fill="#FFE0A3" style="animation-duration:16s;animation-delay:-14.7s"/><circle class="mt" cx="1504" cy="749" r="2.3" fill="#FFE0A3" style="animation-duration:16s;animation-delay:-7.5s"/><circle class="mt" cx="1393" cy="99" r="2.3" fill="#FFE0A3" style="animation-duration:20s;animation-delay:-1.1s"/><circle class="mt" cx="1519" cy="171" r="1.8" fill="#FFE0A3" style="animation-duration:20s;animation-delay:-8.2s"/>
 </svg>
