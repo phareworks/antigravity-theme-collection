@@ -2,7 +2,7 @@
   <img src="assets/logo.svg" alt="Nihon Theme Pack Logo" width="92" height="92" />
 </p>
 
-<h1 align="center">Nihon v5.0 — Animated Painterly &amp; Signature Vector Theme Pack for Google Antigravity</h1>
+<h1 align="center">Nihon v5.1 — Animated Painterly &amp; Extra-HQ Vector Theme Pack for Google Antigravity</h1>
 
 <p align="center">
   <strong>16 museum-grade, WCAG AA-verified themes</strong>: <strong>13 seamlessly looping animated painterly WebP moods</strong> (5 automatic Dark/Light day–night pairs + 3 solo dark moods) plus <strong>3 high-craft Signature Vector SVG editions</strong>, paired with ultra-clean CSS-animated particle SVGs for Chat.
@@ -30,15 +30,15 @@ Shared preset labels automatically switch between **Night** and **Day** with you
 | **Kintsugi · Sumi &amp; Gold** | `#0B0B0D` | `#E6BE68` | Matte sumi-black lacquer — *traveling 24k specular sheen clipped to gold veins &amp; floating gold dust* |
 | **Miyajima · Floating Torii** | `#0C0F1A` | `#F0706E` | Seto Inland Sea *ryōbu-torii* — *flickering tōrō nagashi lanterns, stars &amp; twilight sea ripples* |
 
-## 3 Signature Vector SVG Editions (Crisp Resolution-Independent Art)
+## 3 Signature Vector SVG Editions (Extra-HQ Cubic-Bézier Art)
 
-Dedicated editorial vector Home wallpapers (`1600×900`, `< 120 KiB`, zero `feGaussianBlur`, CSS-animated with full `prefers-reduced-motion` support):
+Iteratively refined Shin-Hanga &amp; 1980s City Pop vector Home wallpapers (`1600×900`, `448–488 KiB`, smooth cubic Béziers, zero `feGaussianBlur`, CSS-animated with full `prefers-reduced-motion` support):
 
 | Preset Label | Mode | Artwork Highlights |
 | :--- | :--- | :--- |
-| **Mount Fuji · Sakura (Vector)** | Dark (`#0D0E18`) | Faceted snowcap Fuji, silky radial-halo moon, Chureito 5-story pagoda, lakeside Torii, procedural 5-petal sakura canopy &amp; drifting petals |
-| **Kyoto · Regen (Vector)** | Dark (`#0B0F14`) | One-point perspective Gion *machiya* alley, Yasaka pagoda in mist, *kōshi* lattice screens, *noren* curtains, ribbed *chōchin* lanterns, broken cobble reflections &amp; 3-layer rain |
-| **Tokyo · City Pop (Vector)** | Light (`#FAF4F8`) | Hiroshi Nagai 1986 poster: volumetric multi-tone cumulus clouds, X-braced lattice Tokyo Tower, 2-depth skyline, sparkling turquoise bay, seaside promenade, lush feathered palm trees &amp; seamless fade |
+| **Mount Fuji · Sakura (Vector)** | Dark (`#0D0E18`) | Faceted snowcap Fuji, sweeping sakura boughs, luminous moon with halo rings, vermilion Chureito 5-story pagoda among black pines, lakeside Torii &amp; lake reflections |
+| **Kyoto · Regen (Vector)** | Dark (`#0B0F14`) | Asymmetric curving Ninenzaka lane at blue-hour twilight, Yasaka Pagoda, dark cedar *machiya* with glowing *shōji* lattices, vermilion *chōchin* lanterns, wet flagstone reflections &amp; 3-layer rain |
+| **Tokyo · City Pop (Vector)** | Light (`#FAF4F8`) | Authentic 1980s Tokyo Bay editorial poster (**zero palm trees!**): red-and-white Tokyo Tower over Minato-ku skyline, sweeping Rainbow Bridge, traditional *yakatabune* lantern boat, sculpted cumulus clouds &amp; twinkling bay glints |
 
 ---
 
@@ -103,7 +103,7 @@ git clone https://github.com/phareworks/nihon-themes.git ~/.gemini/config/plugin
 ## Technical Highlights
 
 - **13 seamlessly looping animated painterly `.webp` wallpapers** (1440×810, 36 frames, `0.25–0.88 MiB` each — well under Antigravity's `4 MiB` limit) with smoothstep bottom blends matching each theme's exact background color.
-- **3 museum-grade Signature Vector `.svg` wallpapers** (`68–114 KiB` each), visually rendered and inspected before release, honoring `@media (prefers-reduced-motion: reduce)`.
+- **3 extra-HQ Signature Vector `.svg` wallpapers** (`448–488 KiB` each, `831–1,151` smooth cubic-Bézier paths, strictly under Antigravity's `512 KiB` cap), iteratively rendered &amp; inspected at 2× zoom before release, honoring `@media (prefers-reduced-motion: reduce)`.
 - **Ultra-clean animated chat overlays** — zero distracting vector buildings in your reading pane; only subtle margin particles honoring `prefers-reduced-motion`.
 - **WCAG AA verified** — every UI &amp; Prism syntax token across all 16 themes passes contrast thresholds (`>= 4.5:1` body/primary, `>= 3:1` accents/comments).
 - **MIT License** — Copyright (c) 2026 [PhareWorks](https://github.com/phareworks).

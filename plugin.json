@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "nihon-themes",
   "displayName": "Nihon",
-  "version": "5.0.0",
-  "description": "Japanese UI theme pack for Antigravity (Living Art & Signature Vector Edition): 16 WCAG AA themes — 13 seamlessly animated painterly WebP moods (5 automatic Dark/Light pairs + 3 solo dark moods) plus 3 high-craft Signature Vector SVG editions and ultra-clean animated particle chat SVGs.",
+  "version": "5.1.0",
+  "description": "Japanese UI theme pack for Antigravity (Living Art & Extra-HQ Vector Edition): 16 WCAG AA themes — 13 seamlessly animated painterly WebP moods (5 automatic Dark/Light pairs + 3 solo dark moods) plus 3 authentic, iteratively refined Shin-Hanga & City Pop cubic-Bezier SVG editions and ultra-clean animated particle chat SVGs.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "PhareWorks",
@@ -32,7 +32,7 @@
     "light-mode"
   ],
   "suggestedPrompts": [
-    "Show me all 16 themes in Nihon v5.0 (Animated WebP + Signature Vector SVG)",
+    "Show me all 16 themes in Nihon v5.1 (Animated WebP + Extra-HQ Vector SVG)",
     "Compare Kyoto Shrine (Animated) with Kyoto Regen (Vector)",
     "Tune the wallpaper opacity or colors of my active Nihon theme"
   ]
