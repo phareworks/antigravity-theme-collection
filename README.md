@@ -2,33 +2,43 @@
   <img src="assets/logo.svg" alt="Nihon Theme Pack Logo" width="92" height="92" />
 </p>
 
-<h1 align="center">Nihon v4.0 — Painterly Japanese Theme Pack for Google Antigravity</h1>
+<h1 align="center">Nihon v5.0 — Animated Painterly &amp; Signature Vector Theme Pack for Google Antigravity</h1>
 
 <p align="center">
-  <strong>13 museum-grade, WCAG AA-verified themes</strong>: 5 automatic Dark/Light day–night pairs + 3 solo dark moods, featuring <strong>1920×1080 painterly WebP Home wallpapers</strong> seamlessly blended into each palette and <strong>ultra-clean CSS-animated particle SVGs</strong> for Chat.
+  <strong>16 museum-grade, WCAG AA-verified themes</strong>: <strong>13 seamlessly looping animated painterly WebP moods</strong> (5 automatic Dark/Light day–night pairs + 3 solo dark moods) plus <strong>3 high-craft Signature Vector SVG editions</strong>, paired with ultra-clean CSS-animated particle SVGs for Chat.
 </p>
 
 ---
 
-## 5 Automatic Day / Night Pairs
+## 5 Automatic Day / Night Pairs (Animated Painterly `.webp`)
 
-Shared preset labels automatically switch between **Night** and **Day** with your macOS / Antigravity appearance mode:
+Shared preset labels automatically switch between **Night** and **Day** with your macOS / Antigravity appearance mode. Every Home wallpaper loops seamlessly at 1440×810 (`36 frames`, `~12 fps`, `0.25–0.88 MiB`):
 
-| Preset Label | Dark Scene (`#bg`) | Light Scene (`#bg`) |
+| Preset Label | Dark Scene (`#bg`) &amp; Live Animation | Light Scene (`#bg`) &amp; Live Animation |
 | :--- | :--- | :--- |
-| **Mount Fuji · Sakura** | Moonlit Mount Fuji, Lake Kawaguchiko, Torii, Chureito pagoda & sakura (`#0D0E18`) | Ukiyo-e woodblock *Morgenrot*, indigo Fuji & Kanagawa waves on *washi* (`#FAF5EE`) |
-| **Kyoto · Schrein** | Rainy midnight Gion alley, Yasaka pagoda & glowing *chōchin* lanterns (`#0B0F14`) | Sunlit Fushimi-Inari vermilion Torii winding through misty cedars (`#F9F4EC`) |
-| **Arashiyama · Bambus** | Moonlit emerald bamboo grove, arched vermilion bridge & fireflies (`#08110E`) | Luminous golden-morning bamboo grove & misty stone path (`#F4F7F3`) |
-| **Tokyo · Yokocho** | Rainy midnight Shinjuku Omoide Yokocho alley & neon reflections (`#0A0914`) | 1986 **City Pop** (Hiroshi Nagai style): Tokyo Bay, Tokyo Tower, pool & palms (`#FAF4F8`) |
-| **Momiji · Herbst** | Moonlit crimson maples overhanging a vermilion temple bridge (`#120B0B`) | Warm sunlit autumn maple canopy & reflective stream (`#FBF5EE`) |
+| **Mount Fuji · Sakura** | Moonlit Fuji, Kawaguchiko, Torii &amp; Chureito — *drifting sakura petals, moonlight shimmer &amp; lantern glow* (`#0D0E18`) | Ukiyo-e *Morgenrot*, indigo Fuji &amp; Kanagawa waves — *sunlit sakura petals &amp; warm sun sparkles* (`#FAF5EE`) |
+| **Kyoto · Schrein** | Rainy midnight Gion alley &amp; Yasaka pagoda — *diagonal rain, breathing lanterns &amp; wet-cobble shimmer* (`#0B0F14`) | Sunlit Fushimi-Inari vermilion Torii — *floating golden dust motes &amp; breathing sunbeams* (`#F9F4EC`) |
+| **Arashiyama · Bambus** | Moonlit bamboo grove &amp; arched bridge — *drifting golden fireflies (*hotaru*) &amp; stream glint* (`#08110E`) | Golden-morning bamboo path — *sunlit pollen motes &amp; drifting bamboo leaves* (`#F4F7F3`) |
+| **Tokyo · Yokocho** | Rainy Shinjuku Omoide Yokocho — *diagonal rain, neon breathing &amp; rising ramen steam* (`#0A0914`) | 1986 **City Pop** (Hiroshi Nagai style) — *twinkling Tokyo Bay water glints &amp; soft sunlit haze* (`#FAF4F8`) |
+| **Momiji · Herbst** | Moonlit crimson maples &amp; vermilion bridge — *tumbling maple leaves &amp; lantern glow* (`#120B0B`) | Sunlit autumn maple stream — *tumbling crimson/gold leaves &amp; warm motes* (`#FBF5EE`) |
 
-## 3 Solo Dark Themes
+## 3 Solo Dark Themes (Animated Painterly `.webp`)
 
-| Preset Label | `#bg` | Primary | Mood |
+| Preset Label | `#bg` | Primary | Mood &amp; Live Animation |
 | :--- | :--- | :--- | :--- |
-| **Hokkaido · Onsen & Schnee** | `#0B1018` | `#8CC4F2` | Steaming outdoor *rotenburo* hot spring, snowy cedars & warm wood lantern |
-| **Kintsugi · Sumi & Gold** | `#0B0B0D` | `#E6BE68` | Matte sumi-black ceramic lacquer repaired with shimmering 24k gold-leaf veins |
-| **Miyajima · Floating Torii** | `#0C0F1A` | `#F0706E` | Iconic *ryōbu-torii* in the Seto Inland Sea at twilight with floating *tōrō nagashi* |
+| **Hokkaido · Onsen &amp; Schnee** | `#0B1018` | `#8CC4F2` | Steaming outdoor *rotenburo* — *multi-depth snowfall, rising steam wisps &amp; wooden lantern glow* |
+| **Kintsugi · Sumi &amp; Gold** | `#0B0B0D` | `#E6BE68` | Matte sumi-black lacquer — *traveling 24k specular sheen clipped to gold veins &amp; floating gold dust* |
+| **Miyajima · Floating Torii** | `#0C0F1A` | `#F0706E` | Seto Inland Sea *ryōbu-torii* — *flickering tōrō nagashi lanterns, stars &amp; twilight sea ripples* |
+
+## 3 Signature Vector SVG Editions (Crisp Resolution-Independent Art)
+
+Dedicated editorial vector Home wallpapers (`1600×900`, `< 120 KiB`, zero `feGaussianBlur`, CSS-animated with full `prefers-reduced-motion` support):
+
+| Preset Label | Mode | Artwork Highlights |
+| :--- | :--- | :--- |
+| **Mount Fuji · Sakura (Vector)** | Dark (`#0D0E18`) | Faceted snowcap Fuji, silky radial-halo moon, Chureito 5-story pagoda, lakeside Torii, procedural 5-petal sakura canopy &amp; drifting petals |
+| **Kyoto · Regen (Vector)** | Dark (`#0B0F14`) | One-point perspective Gion *machiya* alley, Yasaka pagoda in mist, *kōshi* lattice screens, *noren* curtains, ribbed *chōchin* lanterns, broken cobble reflections &amp; 3-layer rain |
+| **Tokyo · City Pop (Vector)** | Light (`#FAF4F8`) | Hiroshi Nagai 1986 poster: volumetric multi-tone cumulus clouds, X-braced lattice Tokyo Tower, 2-depth skyline, sparkling turquoise bay, seaside promenade, lush feathered palm trees &amp; seamless fade |
 
 ---
 
@@ -46,7 +56,7 @@ Shared preset labels automatically switch between **Night** and **Day** with you
 ![Arashiyama Bamboo Dark](assets/arashiyama-bamboo-home.webp)
 ![Arashiyama Bamboo Light](assets/arashiyama-bamboo-light-home.webp)
 
-### Tokyo · Yokocho (Dark) & 1986 City Pop (Light)
+### Tokyo · Yokocho (Dark) &amp; 1986 City Pop (Light)
 ![Tokyo Yokocho Dark](assets/tokyo-yokocho-home.webp)
 ![Tokyo City Pop Light](assets/tokyo-yokocho-light-home.webp)
 
@@ -54,14 +64,15 @@ Shared preset labels automatically switch between **Night** and **Day** with you
 ![Momiji Autumn Dark](assets/momiji-autumn-home.webp)
 ![Momiji Autumn Light](assets/momiji-autumn-light-home.webp)
 
-### Hokkaido · Onsen & Schnee
+### Hokkaido · Onsen &amp; Schnee / Kintsugi · Sumi &amp; Gold / Miyajima · Floating Torii
 ![Hokkaido Onsen](assets/hokkaido-onsen-home.webp)
-
-### Kintsugi · Sumi & Gold
 ![Kintsugi Gold](assets/kintsugi-gold-home.webp)
-
-### Miyajima · Floating Torii
 ![Miyajima Floating Torii](assets/miyajima-torii-home.webp)
+
+### Signature Vector SVG Editions
+![Mount Fuji Sakura Vector](assets/fuji-sakura-vector-home.svg)
+![Kyoto Rain Vector](assets/kyoto-rain-vector-home.svg)
+![Tokyo City Pop Vector](assets/tokyo-citypop-vector-home.svg)
 
 ---
 
@@ -82,16 +93,17 @@ git clone https://github.com/phareworks/nihon-themes.git ~/.gemini/config/plugin
 
 ### Activate in Antigravity App
 
-1. Open **Plugins > Installed > Nihon** and click **Apply** on any theme card.
-2. Switch presets anytime under **Settings > Appearance > Preset**.
+1. Open **Plugins &gt; Installed &gt; Nihon** and click **Apply** on any theme card.
+2. Switch presets anytime under **Settings &gt; Appearance &gt; Preset**.
 
-*(Requires Antigravity App `v2.42.0+`.)*
+*(Requires Antigravity App `v2.42.0+` for animated `.webp` wallpapers.)*
 
 ---
 
 ## Technical Highlights
 
-- **13 painterly 1920×1080 `.webp` wallpapers** (97–298 KB each) with smoothstep bottom blends matching each theme's exact background color.
-- **Ultra-clean animated chat overlays** — zero distracting vector buildings in your reading pane; only subtle margin particles (sakura/momiji petals, fine rain, snow, fireflies, gold dust) honoring `@media (prefers-reduced-motion: reduce)`.
-- **WCAG AA verified** — every UI & Prism syntax token across all 13 themes passes contrast thresholds (`>= 4.5:1` body/primary, `>= 3:1` accents/comments).
+- **13 seamlessly looping animated painterly `.webp` wallpapers** (1440×810, 36 frames, `0.25–0.88 MiB` each — well under Antigravity's `4 MiB` limit) with smoothstep bottom blends matching each theme's exact background color.
+- **3 museum-grade Signature Vector `.svg` wallpapers** (`68–114 KiB` each), visually rendered and inspected before release, honoring `@media (prefers-reduced-motion: reduce)`.
+- **Ultra-clean animated chat overlays** — zero distracting vector buildings in your reading pane; only subtle margin particles honoring `prefers-reduced-motion`.
+- **WCAG AA verified** — every UI &amp; Prism syntax token across all 16 themes passes contrast thresholds (`>= 4.5:1` body/primary, `>= 3:1` accents/comments).
 - **MIT License** — Copyright (c) 2026 [PhareWorks](https://github.com/phareworks).
